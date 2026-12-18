@@ -2,6 +2,8 @@
 
 <h1 align="center">NosTale Client Studio</h1>
 
+<p align="center"><b>▶ <a href="https://radivv.github.io/NosTale-Client-Studio/">Try the live demo</a></b> - the Widget Studio runs in your browser.</p>
+
 <p align="center"><i>by RG.LAB</i></p>
 
 <p align="center">
@@ -81,7 +83,7 @@ Any hotkey can be changed in the window's file (`"hotkey"`).
 
 ## RG Widget Studio
 
-Open [`docs/studio/index.html`](docs/studio/index.html) in any browser (it works offline). If GitHub Pages is enabled for the `docs` folder, it is also online at `https://radivv.github.io/NosTale-Client-Studio/studio/`.
+Open [`docs/studio/index.html`](docs/studio/index.html) in any browser (it works offline). It is also online at <https://radivv.github.io/NosTale-Client-Studio/studio/>.
 
 * 9 element types: label, button, checkbox, slider, dropdown, text field, progress bar, rectangle, item slot; plain or tabbed windows.
 * All 40 windows of the mod as templates.

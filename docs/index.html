@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NosTale Client Studio - live demo</title>
+<meta name="description" content="Design game-style windows for the NosTale client in your browser - try the Widget Studio live.">
+<style>
+:root{--bg:#0d0f13;--panel:#1b1e25;--line:#2f3440;--text:#e8eaee;--dim:#9aa1ad;--gold:#d6aa4c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 50px}
+.hero img{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+h1{font-size:30px;margin:26px 0 6px;text-wrap:balance}h1 span{color:var(--gold)}
+p.lead{color:var(--dim);max-width:68ch;margin:0 0 20px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+a.btn{padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:700;border:1px solid var(--line);color:var(--text);background:var(--panel)}
+a.btn.gold{background:var(--gold);color:#1a1406;border-color:var(--gold)}a.btn:hover{filter:brightness(1.12)}
+a.btn:focus-visible{outline:2px solid #7cc4ff;outline-offset:2px}
+h2{font-size:20px;margin:30px 0 12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.steps div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.steps b{color:var(--gold);display:block;margin-bottom:4px}.steps span{color:var(--dim)}
+.studio{margin-top:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.studio img{width:100%;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+figure img{width:100%;display:block;aspect-ratio:4/3;object-fit:contain;background:#14161b}
+figcaption{padding:8px 12px;color:var(--dim);font-size:14px;text-transform:capitalize}
+footer{color:#5f6672;font-size:13px;margin-top:36px}
+</style></head><body><div class="wrap">
+<div class="hero"><img src="images/hero.png" alt="NosTale Client Studio: game-style windows for the NosTale client"></div>
+<h1>NosTale <span>Client Studio</span> - try it live</h1>
+<p class="lead">The Widget Studio runs right here in your browser. Drag elements onto a game-style window, see it with sample data and download the finished JSON file - no install, nothing to sign up for.</p>
+<div class="btns">
+<a class="btn gold" href="studio/">▶ Open the Widget Studio</a>
+<a class="btn" href="site/">User guide (6 languages)</a>
+<a class="btn" href="https://github.com/Radivv/NosTale-Client-Studio">GitHub</a>
+<a class="btn" href="https://github.com/Radivv/NosTale-Client-Studio/releases/latest">Download the mod</a>
+</div>
+<h2>What to try in the demo</h2>
+<div class="steps">
+<div><b>1. Load an example</b><span>Pick one of the ready-made windows (wheel of fortune, achievements, shop…) from the examples list.</span></div>
+<div><b>2. Change it</b><span>Drag a button or a label, edit its text and colour, add a new element from the palette.</span></div>
+<div><b>3. Download the JSON</b><span>The file you get is exactly what the mod loads in game from the RGWindows folder.</span></div>
+</div>
+<a class="studio" href="studio/" style="display:block"><img src="images/studio.png" alt="The Widget Studio editing a window - click to open it"></a>
+<h2>Windows that ship with the mod</h2>
+<div class="grid"><figure><img loading="lazy" src="images/windows/achievements.png" alt="achievements window"><figcaption>achievements</figcaption></figure><figure><img loading="lazy" src="images/windows/admin.png" alt="admin window"><figcaption>admin</figcaption></figure><figure><img loading="lazy" src="images/windows/bestiary.png" alt="bestiary window"><figcaption>bestiary</figcaption></figure><figure><img loading="lazy" src="images/windows/betting.png" alt="betting window"><figcaption>betting</figcaption></figure><figure><img loading="lazy" src="images/windows/calculator.png" alt="calculator window"><figcaption>calculator</figcaption></figure><figure><img loading="lazy" src="images/windows/controls.png" alt="controls window"><figcaption>controls</figcaption></figure><figure><img loading="lazy" src="images/windows/daily.png" alt="daily window"><figcaption>daily</figcaption></figure><figure><img loading="lazy" src="images/windows/drops.png" alt="drops window"><figcaption>drops</figcaption></figure><figure><img loading="lazy" src="images/windows/encyclopedia.png" alt="encyclopedia window"><figcaption>encyclopedia</figcaption></figure><figure><img loading="lazy" src="images/windows/event_calendar.png" alt="event calendar window"><figcaption>event calendar</figcaption></figure><figure><img loading="lazy" src="images/windows/fitting_room.png" alt="fitting room window"><figcaption>fitting room</figcaption></figure><figure><img loading="lazy" src="images/windows/fortune_wheel.png" alt="fortune wheel window"><figcaption>fortune wheel</figcaption></figure></div>
+<footer>NosTale is a trademark of Gameforge 4D GmbH / Entwell Co., Ltd. This project is not affiliated with them. The window pictures are drawn by the Studio, not taken from the game. © 2026 Radivv (RG.LAB), MIT licence.</footer>
+</div></body></html>
