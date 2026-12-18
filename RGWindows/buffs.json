@@ -1,0 +1,156 @@
+{
+  "id": "buffs",
+  "title": "Effects",
+  "x": 20,
+  "y": 460,
+  "w": 310,
+  "h": 190,
+  "close": false,
+  "autoVisible": "{buff_count}",
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 170,
+      "text": "{buff1_name}"
+    },
+    {
+      "type": "progress",
+      "x": 175,
+      "y": 4,
+      "w": 60,
+      "h": 8,
+      "value": "{buff1_bar}",
+      "max": 100,
+      "color": "#3c8ce6"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 0,
+      "w": 50,
+      "text": "{buff1_time}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 22,
+      "w": 170,
+      "text": "{buff2_name}"
+    },
+    {
+      "type": "progress",
+      "x": 175,
+      "y": 26,
+      "w": 60,
+      "h": 8,
+      "value": "{buff2_bar}",
+      "max": 100,
+      "color": "#3c8ce6"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 22,
+      "w": 50,
+      "text": "{buff2_time}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 44,
+      "w": 170,
+      "text": "{buff3_name}"
+    },
+    {
+      "type": "progress",
+      "x": 175,
+      "y": 48,
+      "w": 60,
+      "h": 8,
+      "value": "{buff3_bar}",
+      "max": 100,
+      "color": "#3c8ce6"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 44,
+      "w": 50,
+      "text": "{buff3_time}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 66,
+      "w": 170,
+      "text": "{buff4_name}"
+    },
+    {
+      "type": "progress",
+      "x": 175,
+      "y": 70,
+      "w": 60,
+      "h": 8,
+      "value": "{buff4_bar}",
+      "max": 100,
+      "color": "#3c8ce6"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 66,
+      "w": 50,
+      "text": "{buff4_time}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 88,
+      "w": 170,
+      "text": "{buff5_name}"
+    },
+    {
+      "type": "progress",
+      "x": 175,
+      "y": 92,
+      "w": 60,
+      "h": 8,
+      "value": "{buff5_bar}",
+      "max": 100,
+      "color": "#3c8ce6"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 88,
+      "w": 50,
+      "text": "{buff5_time}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 110,
+      "w": 170,
+      "text": "{buff6_name}"
+    },
+    {
+      "type": "progress",
+      "x": 175,
+      "y": 114,
+      "w": 60,
+      "h": 8,
+      "value": "{buff6_bar}",
+      "max": 100,
+      "color": "#3c8ce6"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 110,
+      "w": 50,
+      "text": "{buff6_time}"
+    }
+  ]
+}

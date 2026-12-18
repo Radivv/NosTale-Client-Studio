@@ -1,0 +1,204 @@
+{
+  "id": "poll",
+  "title": "Server poll",
+  "x": 300,
+  "y": 100,
+  "w": 380,
+  "h": 290,
+  "close": true,
+  "hotkey": "SHIFT+F5",
+  "visible": false,
+  "showOn": "poll",
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 350,
+      "text": "{poll_q}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 18,
+      "w": 350,
+      "text": "{poll_state}   votes: {poll_votes}"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 38,
+      "w": 350,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 44,
+      "w": 170,
+      "text": "{poll_opt1}",
+      "action": {
+        "type": "poll_vote",
+        "option": 1
+      }
+    },
+    {
+      "type": "progress",
+      "x": 182,
+      "y": 48,
+      "w": 120,
+      "h": 8,
+      "value": "{poll_bar1}",
+      "max": 100,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 308,
+      "y": 45,
+      "w": 45,
+      "text": "{poll_pct1}"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 72,
+      "w": 170,
+      "text": "{poll_opt2}",
+      "action": {
+        "type": "poll_vote",
+        "option": 2
+      }
+    },
+    {
+      "type": "progress",
+      "x": 182,
+      "y": 76,
+      "w": 120,
+      "h": 8,
+      "value": "{poll_bar2}",
+      "max": 100,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 308,
+      "y": 73,
+      "w": 45,
+      "text": "{poll_pct2}"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 100,
+      "w": 170,
+      "text": "{poll_opt3}",
+      "action": {
+        "type": "poll_vote",
+        "option": 3
+      }
+    },
+    {
+      "type": "progress",
+      "x": 182,
+      "y": 104,
+      "w": 120,
+      "h": 8,
+      "value": "{poll_bar3}",
+      "max": 100,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 308,
+      "y": 101,
+      "w": 45,
+      "text": "{poll_pct3}"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 128,
+      "w": 170,
+      "text": "{poll_opt4}",
+      "action": {
+        "type": "poll_vote",
+        "option": 4
+      }
+    },
+    {
+      "type": "progress",
+      "x": 182,
+      "y": 132,
+      "w": 120,
+      "h": 8,
+      "value": "{poll_bar4}",
+      "max": 100,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 308,
+      "y": 129,
+      "w": 45,
+      "text": "{poll_pct4}"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 156,
+      "w": 170,
+      "text": "{poll_opt5}",
+      "action": {
+        "type": "poll_vote",
+        "option": 5
+      }
+    },
+    {
+      "type": "progress",
+      "x": 182,
+      "y": 160,
+      "w": 120,
+      "h": 8,
+      "value": "{poll_bar5}",
+      "max": 100,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 308,
+      "y": 157,
+      "w": 45,
+      "text": "{poll_pct5}"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 184,
+      "w": 170,
+      "text": "{poll_opt6}",
+      "action": {
+        "type": "poll_vote",
+        "option": 6
+      }
+    },
+    {
+      "type": "progress",
+      "x": 182,
+      "y": 188,
+      "w": 120,
+      "h": 8,
+      "value": "{poll_bar6}",
+      "max": 100,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 308,
+      "y": 185,
+      "w": 45,
+      "text": "{poll_pct6}"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "packets",
+  "title": "Packet viewer",
+  "x": 300,
+  "y": 60,
+  "w": 560,
+  "h": 360,
+  "close": true,
+  "hotkey": "F6",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 60,
+      "text": "Filter:"
+    },
+    {
+      "type": "edit",
+      "x": 50,
+      "y": 0,
+      "w": 120,
+      "h": 22,
+      "var": "filter",
+      "text": ""
+    },
+    {
+      "type": "button",
+      "x": 178,
+      "y": 2,
+      "w": 80,
+      "text": "Filter",
+      "action": {
+        "type": "filter",
+        "text": "{var:filter}"
+      }
+    },
+    {
+      "type": "button",
+      "x": 264,
+      "y": 2,
+      "w": 80,
+      "text": "All",
+      "action": {
+        "type": "filter",
+        "text": ""
+      }
+    },
+    {
+      "type": "button",
+      "x": 350,
+      "y": 2,
+      "w": 80,
+      "text": "Pause",
+      "action": {
+        "type": "pause"
+      }
+    },
+    {
+      "type": "button",
+      "x": 436,
+      "y": 2,
+      "w": 80,
+      "text": "Clear",
+      "action": {
+        "type": "reset",
+        "what": "log"
+      }
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 28,
+      "w": 520,
+      "text": "Packets: {pkt_total}   filter: {pkt_filter}   {pkt_paused}   (< from server, > to server)"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 48,
+      "w": 520,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 54,
+      "w": 520,
+      "text": "{pkt1}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 71,
+      "w": 520,
+      "text": "{pkt2}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 88,
+      "w": 520,
+      "text": "{pkt3}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 105,
+      "w": 520,
+      "text": "{pkt4}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 122,
+      "w": 520,
+      "text": "{pkt5}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 139,
+      "w": 520,
+      "text": "{pkt6}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 156,
+      "w": 520,
+      "text": "{pkt7}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 173,
+      "w": 520,
+      "text": "{pkt8}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 190,
+      "w": 520,
+      "text": "{pkt9}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 207,
+      "w": 520,
+      "text": "{pkt10}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 224,
+      "w": 520,
+      "text": "{pkt11}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 241,
+      "w": 520,
+      "text": "{pkt12}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 258,
+      "w": 520,
+      "text": "{pkt13}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 275,
+      "w": 520,
+      "text": "{pkt14}"
+    }
+  ]
+}

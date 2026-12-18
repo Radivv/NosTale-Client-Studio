@@ -1,0 +1,48 @@
+{
+  "id": "session",
+  "title": "Session",
+  "x": 20,
+  "y": 300,
+  "w": 230,
+  "h": 150,
+  "close": true,
+  "hotkey": "F8",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 200,
+      "text": "Time: {time}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 20,
+      "w": 200,
+      "text": "Gold: {gold}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 40,
+      "w": 200,
+      "text": "Level {level}, job {joblevel}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 60,
+      "w": 200,
+      "text": "EXP: {exp}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 80,
+      "w": 200,
+      "text": "Map {map}  ({x}, {y})"
+    }
+  ]
+}

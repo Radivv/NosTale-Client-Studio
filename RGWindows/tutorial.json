@@ -1,0 +1,69 @@
+{
+  "id": "tutorial",
+  "title": "Tutorial",
+  "anchor": "bottom",
+  "x": 0,
+  "y": 170,
+  "w": 480,
+  "h": 130,
+  "close": false,
+  "autoVisible": "{tut_active}",
+  "remember": false,
+  "widgets": [
+    {
+      "type": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 456,
+      "h": 3,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 8,
+      "w": 350,
+      "text": "{tut_text}"
+    },
+    {
+      "type": "label",
+      "x": 380,
+      "y": 8,
+      "w": 70,
+      "text": "{tut_step}"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 50,
+      "w": 110,
+      "text": "« Back",
+      "action": {
+        "type": "tutorial",
+        "do": "prev"
+      }
+    },
+    {
+      "type": "button",
+      "x": 120,
+      "y": 50,
+      "w": 110,
+      "text": "Next »",
+      "action": {
+        "type": "tutorial",
+        "do": "next"
+      }
+    },
+    {
+      "type": "button",
+      "x": 336,
+      "y": 50,
+      "w": 110,
+      "text": "Finish",
+      "action": {
+        "type": "tutorial",
+        "do": "end"
+      }
+    }
+  ]
+}

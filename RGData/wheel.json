@@ -1,0 +1,13 @@
+{
+  "_info": "Wheel of fortune fields used when the server sends none (rg_wheel_items). Without a server the wheel only shows a result – the server gives the reward.",
+  "items": [
+    "10,000 gold",
+    "50,000 gold",
+    "Angel's Feather",
+    "5 x Seed of Power",
+    "Raid Box",
+    "100,000 gold",
+    "Wings for 7 days",
+    "JACKPOT 1,000,000"
+  ]
+}

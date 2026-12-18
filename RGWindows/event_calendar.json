@@ -1,0 +1,133 @@
+{
+  "id": "event_calendar",
+  "title": "Events this week",
+  "x": 200,
+  "y": 90,
+  "w": 560,
+  "h": 290,
+  "close": true,
+  "hotkey": "SHIFT+F4",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 520,
+      "text": "{week_today}   ·   next: {event_line}"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 20,
+      "w": 520,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 28,
+      "w": 100,
+      "text": "Monday"
+    },
+    {
+      "type": "label",
+      "x": 104,
+      "y": 28,
+      "w": 420,
+      "text": "{week_1}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 54,
+      "w": 100,
+      "text": "Tuesday"
+    },
+    {
+      "type": "label",
+      "x": 104,
+      "y": 54,
+      "w": 420,
+      "text": "{week_2}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 80,
+      "w": 100,
+      "text": "Wednesday"
+    },
+    {
+      "type": "label",
+      "x": 104,
+      "y": 80,
+      "w": 420,
+      "text": "{week_3}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 106,
+      "w": 100,
+      "text": "Thursday"
+    },
+    {
+      "type": "label",
+      "x": 104,
+      "y": 106,
+      "w": 420,
+      "text": "{week_4}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 132,
+      "w": 100,
+      "text": "Friday"
+    },
+    {
+      "type": "label",
+      "x": 104,
+      "y": 132,
+      "w": 420,
+      "text": "{week_5}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 158,
+      "w": 100,
+      "text": "Saturday"
+    },
+    {
+      "type": "label",
+      "x": 104,
+      "y": 158,
+      "w": 420,
+      "text": "{week_6}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 184,
+      "w": 100,
+      "text": "Sunday"
+    },
+    {
+      "type": "label",
+      "x": 104,
+      "y": 184,
+      "w": 420,
+      "text": "{week_7}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 216,
+      "w": 520,
+      "text": "Schedule: RGData\\events.json (the server can add its own with rg_event)"
+    }
+  ]
+}

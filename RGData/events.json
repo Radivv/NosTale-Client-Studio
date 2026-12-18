@@ -1,0 +1,42 @@
+{
+  "_info": "Event schedule used when the server sends nothing. times = start times, duration = minutes, days = weekdays (1 = Monday, empty = every day). The server can override it with the rg_event packet.",
+  "events": [
+    {
+      "name": "Instant Combat",
+      "times": [
+        "10:00",
+        "14:00",
+        "18:00",
+        "22:00"
+      ],
+      "duration": 15
+    },
+    {
+      "name": "Demon Invasion",
+      "times": [
+        "20:00"
+      ],
+      "duration": 30,
+      "days": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "Happy Hour: double EXP",
+      "times": [
+        "19:00"
+      ],
+      "duration": 60
+    },
+    {
+      "name": "Chicken King Raid",
+      "times": [
+        "12:00",
+        "21:00"
+      ],
+      "duration": 20
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "_info": "Custom item descriptions shown next to the mouse (item number -> title and up to 4 lines). E.g. for rare items.",
+  "2083": {
+    "title": "Arrows for Short Bow",
+    "lines": [
+      "Standard archer ammunition.",
+      "Dropped by: Fox, Chicken, Lamb",
+      "RG server: +5% damage in events",
+      "Cannot be sold on the NosBazaar"
+    ]
+  },
+  "2084": {
+    "title": "Arrows for Long Bow",
+    "lines": [
+      "Ammunition for long bows.",
+      "RG server: rare raid reward"
+    ]
+  },
+  "2282": {
+    "title": "Angel's Feather",
+    "lines": [
+      "Rare upgrade item.",
+      "Dropped by raid bosses"
+    ]
+  }
+}

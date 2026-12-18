@@ -1,0 +1,60 @@
+{
+  "_info": "Tutorial steps. find = part of the game element's class name (check it with the F3 inspector); area = [x, y, width, height] as a fraction of the screen when find finds nothing; window = mod window to show.",
+  "steps": [
+    {
+      "text": "Welcome to the server! In a few steps I'll show you where everything is."
+    },
+    {
+      "text": "Here are your character's health, mana and level.",
+      "find": "CharStatus",
+      "area": [
+        0.0,
+        0.0,
+        0.3,
+        0.13
+      ]
+    },
+    {
+      "text": "This is the skill bar – keys 1–0 and F1–F9.",
+      "find": "QuickSlot",
+      "area": [
+        0.22,
+        0.86,
+        0.56,
+        0.13
+      ]
+    },
+    {
+      "text": "The area map. It shows portals, NPCs and other players.",
+      "find": "MiniMap",
+      "area": [
+        0.78,
+        0.0,
+        0.22,
+        0.27
+      ]
+    },
+    {
+      "text": "Chat – this is where you talk to other players.",
+      "find": "Chat",
+      "area": [
+        0.0,
+        0.62,
+        0.36,
+        0.24
+      ]
+    },
+    {
+      "text": "F10 opens the server settings: language, themes and all windows.",
+      "window": "settings"
+    },
+    {
+      "text": "Collect your daily login reward here.",
+      "window": "login_calendar"
+    },
+    {
+      "text": "And here you spin the wheel of fortune – once a day! Have fun.",
+      "window": "fortune_wheel"
+    }
+  ]
+}

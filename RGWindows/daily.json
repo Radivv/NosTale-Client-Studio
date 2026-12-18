@@ -1,0 +1,243 @@
+{
+  "id": "daily",
+  "title": "Daily tasks",
+  "x": 300,
+  "y": 110,
+  "w": 340,
+  "h": 310,
+  "close": true,
+  "hotkey": "NUM6",
+  "visible": false,
+  "pages": [
+    {
+      "title": "Today",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Completed: {daily_done} of {daily_total}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 18,
+          "w": 310,
+          "text": "Reset in: {daily_reset}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 38,
+          "w": 290,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 44,
+          "w": 215,
+          "text": "{daily1}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 48,
+          "w": 72,
+          "h": 8,
+          "value": "{daily1_bar}",
+          "max": 100,
+          "color": "#3cc8a0"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 70,
+          "w": 215,
+          "text": "{daily2}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 74,
+          "w": 72,
+          "h": 8,
+          "value": "{daily2_bar}",
+          "max": 100,
+          "color": "#3cc8a0"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 96,
+          "w": 215,
+          "text": "{daily3}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 100,
+          "w": 72,
+          "h": 8,
+          "value": "{daily3_bar}",
+          "max": 100,
+          "color": "#3cc8a0"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 122,
+          "w": 215,
+          "text": "{daily4}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 126,
+          "w": 72,
+          "h": 8,
+          "value": "{daily4_bar}",
+          "max": 100,
+          "color": "#3cc8a0"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 148,
+          "w": 215,
+          "text": "{daily5}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 152,
+          "w": 72,
+          "h": 8,
+          "value": "{daily5_bar}",
+          "max": 100,
+          "color": "#3cc8a0"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 174,
+          "w": 215,
+          "text": "{daily6}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 178,
+          "w": 72,
+          "h": 8,
+          "value": "{daily6_bar}",
+          "max": 100,
+          "color": "#3cc8a0"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 200,
+          "w": 215,
+          "text": "{daily7}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 204,
+          "w": 72,
+          "h": 8,
+          "value": "{daily7_bar}",
+          "max": 100,
+          "color": "#3cc8a0"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 226,
+          "w": 215,
+          "text": "{daily8}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 230,
+          "w": 72,
+          "h": 8,
+          "value": "{daily8_bar}",
+          "max": 100,
+          "color": "#3cc8a0"
+        }
+      ]
+    },
+    {
+      "title": "Server",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Fake server packets:"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 22,
+          "w": 300,
+          "text": "1. Server adds a task",
+          "action": {
+            "type": "recv",
+            "packet": "rg_daily_def d_foxes 30 Fox hunt|Defeat 30 Foxes|10,000 gold"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 48,
+          "w": 300,
+          "text": "2. Progress 12/30",
+          "action": {
+            "type": "recv",
+            "packet": "rg_daily d_foxes 12"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 300,
+          "text": "3. Completed",
+          "action": {
+            "type": "recv",
+            "packet": "rg_daily_done d_foxes"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 100,
+          "w": 300,
+          "text": "4. Reset in 1 hour",
+          "action": {
+            "type": "recv",
+            "packet": "rg_daily_reset 3600"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 126,
+          "w": 300,
+          "text": "5. Server clears its list",
+          "action": {
+            "type": "recv",
+            "packet": "rg_daily_clear"
+          }
+        }
+      ]
+    }
+  ]
+}

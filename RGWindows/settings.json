@@ -1,0 +1,921 @@
+{
+  "id": "settings",
+  "title": "RG settings",
+  "x": 260,
+  "y": 90,
+  "w": 430,
+  "h": 430,
+  "close": true,
+  "hotkey": "F10",
+  "visible": false,
+  "pages": [
+    {
+      "title": "Language",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 300,
+          "text": "Language: {lang_name}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 20,
+          "w": 300,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 136,
+          "w": 300,
+          "text": "Item and monster names in another language:"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 152,
+          "w": 300,
+          "text": "folder RGData\\<language code> (e.g. RGData\\en)"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 28,
+          "w": 150,
+          "text": "Polski",
+          "action": {
+            "type": "lang",
+            "lang": "pl"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 28,
+          "w": 150,
+          "text": "English",
+          "action": {
+            "type": "lang",
+            "lang": "en"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 54,
+          "w": 150,
+          "text": "Deutsch",
+          "action": {
+            "type": "lang",
+            "lang": "de"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 54,
+          "w": 150,
+          "text": "Français",
+          "action": {
+            "type": "lang",
+            "lang": "fr"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 80,
+          "w": 150,
+          "text": "Español",
+          "action": {
+            "type": "lang",
+            "lang": "es"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 80,
+          "w": 150,
+          "text": "Italiano",
+          "action": {
+            "type": "lang",
+            "lang": "it"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 106,
+          "w": 150,
+          "text": "Čeština",
+          "action": {
+            "type": "lang",
+            "lang": "cz"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 106,
+          "w": 150,
+          "text": "Türkçe",
+          "action": {
+            "type": "lang",
+            "lang": "tr"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Look",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 320,
+          "text": "Window theme: {theme}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 20,
+          "w": 100,
+          "text": "Default",
+          "action": {
+            "type": "theme",
+            "name": ""
+          }
+        },
+        {
+          "type": "button",
+          "x": 110,
+          "y": 20,
+          "w": 100,
+          "text": "Christmas",
+          "action": {
+            "type": "theme",
+            "name": "christmas"
+          }
+        },
+        {
+          "type": "button",
+          "x": 216,
+          "y": 20,
+          "w": 100,
+          "text": "Night",
+          "action": {
+            "type": "theme",
+            "name": "night"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 50,
+          "w": 312,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 56,
+          "w": 320,
+          "text": "Fog by time of day: {daynight}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 76,
+          "w": 150,
+          "text": "On / off",
+          "action": {
+            "type": "daynight",
+            "on": "toggle"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 106,
+          "w": 312,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 112,
+          "w": 320,
+          "text": "Cinema mode (Ctrl+K ends):"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 132,
+          "w": 150,
+          "text": "Rotate camera",
+          "action": {
+            "type": "cinema",
+            "speed": 0.15
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 132,
+          "w": 150,
+          "text": "Without UI",
+          "action": {
+            "type": "cinema",
+            "speed": 0.12,
+            "hideUi": true
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 162,
+          "w": 312,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 170,
+          "w": 150,
+          "text": "Screenshot (Ctrl+P)",
+          "action": {
+            "type": "screenshot"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Showcase",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 320,
+          "text": "Sample data in all windows – for screenshots."
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 20,
+          "w": 150,
+          "text": "Showcase: on / off",
+          "action": {
+            "type": "demo",
+            "on": "toggle"
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 20,
+          "w": 150,
+          "text": "Hide all",
+          "action": {
+            "type": "hide_all"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 50,
+          "w": 312,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 56,
+          "w": 320,
+          "text": "Ready scenes (Alt+F1…F7):"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 76,
+          "w": 152,
+          "text": "Combat and raid",
+          "action": {
+            "type": "scene",
+            "name": "combat"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 76,
+          "w": 152,
+          "text": "Character looks",
+          "action": {
+            "type": "scene",
+            "name": "looks"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 101,
+          "w": 152,
+          "text": "Server life",
+          "action": {
+            "type": "scene",
+            "name": "server"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 101,
+          "w": 152,
+          "text": "Upgrading",
+          "action": {
+            "type": "scene",
+            "name": "progress"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 126,
+          "w": 152,
+          "text": "Character and loot",
+          "action": {
+            "type": "scene",
+            "name": "character"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 126,
+          "w": 152,
+          "text": "Admin panel",
+          "action": {
+            "type": "scene",
+            "name": "admin"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 151,
+          "w": 152,
+          "text": "Christmas",
+          "action": {
+            "type": "scene",
+            "name": "christmas"
+          }
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 180,
+          "w": 320,
+          "text": "Then Ctrl+P takes a screenshot with the server logo."
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 198,
+          "w": 320,
+          "text": "Data: RGData\\demo.json, scenes: RGData\\scenes.json"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 220,
+          "w": 150,
+          "text": "Restart tutorial",
+          "action": {
+            "type": "tutorial",
+            "do": "start"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Windows",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Show / hide window:"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 20,
+          "w": 152,
+          "text": "Statistics",
+          "action": {
+            "type": "toggle",
+            "window": "stats"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 20,
+          "w": 152,
+          "text": "Raid report",
+          "action": {
+            "type": "toggle",
+            "window": "raid_report"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 45,
+          "w": 152,
+          "text": "Loot log",
+          "action": {
+            "type": "toggle",
+            "window": "drops"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 45,
+          "w": 152,
+          "text": "Quest helper",
+          "action": {
+            "type": "toggle",
+            "window": "quests"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 70,
+          "w": 152,
+          "text": "Bestiary",
+          "action": {
+            "type": "toggle",
+            "window": "bestiary"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 70,
+          "w": 152,
+          "text": "Achievements",
+          "action": {
+            "type": "toggle",
+            "window": "achievements"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 95,
+          "w": 152,
+          "text": "Daily tasks",
+          "action": {
+            "type": "toggle",
+            "window": "daily"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 95,
+          "w": 152,
+          "text": "Ranking",
+          "action": {
+            "type": "toggle",
+            "window": "ranking"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 120,
+          "w": 152,
+          "text": "Login rewards",
+          "action": {
+            "type": "toggle",
+            "window": "login_calendar"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 120,
+          "w": 152,
+          "text": "Upgrade calculator",
+          "action": {
+            "type": "toggle",
+            "window": "calculator"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 145,
+          "w": 152,
+          "text": "Skill keys",
+          "action": {
+            "type": "toggle",
+            "window": "skills"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 145,
+          "w": 152,
+          "text": "Item bar",
+          "action": {
+            "type": "toggle",
+            "window": "item_bar"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 170,
+          "w": 152,
+          "text": "Packet viewer",
+          "action": {
+            "type": "toggle",
+            "window": "packets"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 170,
+          "w": 152,
+          "text": "Controls",
+          "action": {
+            "type": "toggle",
+            "window": "controls"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 195,
+          "w": 152,
+          "text": "Fitting room",
+          "action": {
+            "type": "toggle",
+            "window": "fitting_room"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 195,
+          "w": 152,
+          "text": "Wardrobe",
+          "action": {
+            "type": "toggle",
+            "window": "wardrobe"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 220,
+          "w": 152,
+          "text": "Encyclopedia",
+          "action": {
+            "type": "toggle",
+            "window": "encyclopedia"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 220,
+          "w": 152,
+          "text": "Weekly events",
+          "action": {
+            "type": "toggle",
+            "window": "event_calendar"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 245,
+          "w": 152,
+          "text": "Poll",
+          "action": {
+            "type": "toggle",
+            "window": "poll"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 245,
+          "w": 152,
+          "text": "Upgrade manager",
+          "action": {
+            "type": "toggle",
+            "window": "upgrade_manager"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 270,
+          "w": 152,
+          "text": "SP perfection",
+          "action": {
+            "type": "toggle",
+            "window": "sp_perfection"
+          }
+        },
+        {
+          "type": "button",
+          "x": 162,
+          "y": 270,
+          "w": 152,
+          "text": "Equipment betting",
+          "action": {
+            "type": "toggle",
+            "window": "betting"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 295,
+          "w": 152,
+          "text": "Wheel of fortune",
+          "action": {
+            "type": "toggle",
+            "window": "fortune_wheel"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Test",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Fake events (no server needed):"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 20,
+          "w": 150,
+          "text": "Event in 10 s",
+          "action": {
+            "type": "recv",
+            "packet": "rg_event test 10 120 Test event"
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 20,
+          "w": 150,
+          "text": "Event in 6 min",
+          "action": {
+            "type": "recv",
+            "packet": "rg_event test2 360 600 Demon Invasion"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 46,
+          "w": 150,
+          "text": "Remove events",
+          "action": {
+            "type": "recv",
+            "packet": "rg_event_clear"
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 46,
+          "w": 150,
+          "text": "Notification",
+          "action": {
+            "type": "toast",
+            "text": "This is a sample notification"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 72,
+          "w": 150,
+          "text": "Boss 49%",
+          "action": [
+            {
+              "type": "recv",
+              "packet": "rboss 3 999 100 100 2000"
+            },
+            {
+              "type": "recv",
+              "packet": "rboss 3 999 49 100 2000"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 72,
+          "w": 150,
+          "text": "Tip",
+          "action": [
+            {
+              "type": "show",
+              "window": "tip"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 98,
+          "w": 150,
+          "text": "Server message",
+          "action": {
+            "type": "recv",
+            "packet": "rg_news New event this weekend: double EXP!"
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 98,
+          "w": 150,
+          "text": "Calendar",
+          "action": {
+            "type": "show",
+            "window": "login_calendar"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 124,
+          "w": 150,
+          "text": "Admin mode: on",
+          "action": {
+            "type": "recv",
+            "packet": "rg_admin 1"
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 124,
+          "w": 150,
+          "text": "Admin mode: off",
+          "action": {
+            "type": "recv",
+            "packet": "rg_admin 0"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 150,
+          "w": 150,
+          "text": "Poll (2 min)",
+          "action": [
+            {
+              "type": "recv",
+              "packet": "rg_poll p1 120 Which event on Saturday?|Double EXP|Demon Invasion|PvP Tournament"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_poll_result p1 20 45 35 20"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 150,
+          "w": 150,
+          "text": "Red fog",
+          "action": {
+            "type": "recv",
+            "packet": "rg_fog 220 40 40"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 182,
+          "w": 306,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 188,
+          "w": 310,
+          "text": "Windows and keys are saved separately"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 204,
+          "w": 310,
+          "text": "for each character (RGCharacters.ini)."
+        }
+      ]
+    }
+  ],
+  "binds": [
+    {
+      "key": "CTRL+K",
+      "action": {
+        "type": "cinema",
+        "speed": 0.15
+      }
+    },
+    {
+      "key": "CTRL+P",
+      "action": {
+        "type": "screenshot"
+      }
+    },
+    {
+      "key": "ALT+F1",
+      "action": {
+        "type": "scene",
+        "name": "combat"
+      }
+    },
+    {
+      "key": "ALT+F2",
+      "action": {
+        "type": "scene",
+        "name": "looks"
+      }
+    },
+    {
+      "key": "ALT+F3",
+      "action": {
+        "type": "scene",
+        "name": "server"
+      }
+    },
+    {
+      "key": "ALT+F4",
+      "action": {
+        "type": "scene",
+        "name": "progress"
+      }
+    },
+    {
+      "key": "ALT+F5",
+      "action": {
+        "type": "scene",
+        "name": "character"
+      }
+    },
+    {
+      "key": "ALT+F6",
+      "action": {
+        "type": "scene",
+        "name": "admin"
+      }
+    },
+    {
+      "key": "ALT+F7",
+      "action": {
+        "type": "scene",
+        "name": "christmas"
+      }
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "party",
+  "title": "Party",
+  "x": 12,
+  "y": 150,
+  "w": 320,
+  "h": 210,
+  "close": false,
+  "autoVisible": "{party_has}",
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 170,
+      "text": "{party1_name}"
+    },
+    {
+      "type": "label",
+      "x": 176,
+      "y": 0,
+      "w": 110,
+      "text": "{party1_lvl}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 18,
+      "w": 220,
+      "h": 7,
+      "value": "{party1_hp}",
+      "max": 100,
+      "color": "#dc3c3c"
+    },
+    {
+      "type": "label",
+      "x": 230,
+      "y": 13,
+      "w": 60,
+      "text": "{party1_state}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 28,
+      "w": 220,
+      "h": 5,
+      "value": "{party1_mp}",
+      "max": 100,
+      "color": "#3c8ce6"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 42,
+      "w": 170,
+      "text": "{party2_name}"
+    },
+    {
+      "type": "label",
+      "x": 176,
+      "y": 42,
+      "w": 110,
+      "text": "{party2_lvl}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 60,
+      "w": 220,
+      "h": 7,
+      "value": "{party2_hp}",
+      "max": 100,
+      "color": "#dc3c3c"
+    },
+    {
+      "type": "label",
+      "x": 230,
+      "y": 55,
+      "w": 60,
+      "text": "{party2_state}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 70,
+      "w": 220,
+      "h": 5,
+      "value": "{party2_mp}",
+      "max": 100,
+      "color": "#3c8ce6"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 84,
+      "w": 170,
+      "text": "{party3_name}"
+    },
+    {
+      "type": "label",
+      "x": 176,
+      "y": 84,
+      "w": 110,
+      "text": "{party3_lvl}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 102,
+      "w": 220,
+      "h": 7,
+      "value": "{party3_hp}",
+      "max": 100,
+      "color": "#dc3c3c"
+    },
+    {
+      "type": "label",
+      "x": 230,
+      "y": 97,
+      "w": 60,
+      "text": "{party3_state}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 112,
+      "w": 220,
+      "h": 5,
+      "value": "{party3_mp}",
+      "max": 100,
+      "color": "#3c8ce6"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 126,
+      "w": 170,
+      "text": "{party4_name}"
+    },
+    {
+      "type": "label",
+      "x": 176,
+      "y": 126,
+      "w": 110,
+      "text": "{party4_lvl}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 144,
+      "w": 220,
+      "h": 7,
+      "value": "{party4_hp}",
+      "max": 100,
+      "color": "#dc3c3c"
+    },
+    {
+      "type": "label",
+      "x": 230,
+      "y": 139,
+      "w": 60,
+      "text": "{party4_state}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 154,
+      "w": 220,
+      "h": 5,
+      "value": "{party4_mp}",
+      "max": 100,
+      "color": "#3c8ce6"
+    }
+  ]
+}

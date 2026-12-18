@@ -1,0 +1,220 @@
+{
+  "id": "controls",
+  "title": "Controls and world",
+  "x": 860,
+  "y": 120,
+  "w": 300,
+  "h": 360,
+  "close": true,
+  "hotkey": "F2",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 270,
+      "text": "Camera"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 20,
+      "w": 84,
+      "text": "◀ rotate",
+      "action": {
+        "type": "camera",
+        "rotate": -0.4
+      }
+    },
+    {
+      "type": "button",
+      "x": 94,
+      "y": 20,
+      "w": 84,
+      "text": "rotate ▶",
+      "action": {
+        "type": "camera",
+        "rotate": 0.4
+      }
+    },
+    {
+      "type": "button",
+      "x": 184,
+      "y": 20,
+      "w": 84,
+      "text": "angle",
+      "action": {
+        "type": "camera",
+        "tilt": 0.15
+      }
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 42,
+      "w": 84,
+      "text": "zoom in",
+      "action": {
+        "type": "camera",
+        "zoom": -1
+      }
+    },
+    {
+      "type": "button",
+      "x": 94,
+      "y": 42,
+      "w": 84,
+      "text": "zoom out",
+      "action": {
+        "type": "camera",
+        "zoom": 1
+      }
+    },
+    {
+      "type": "button",
+      "x": 184,
+      "y": 42,
+      "w": 84,
+      "text": "further",
+      "action": {
+        "type": "camera",
+        "zoomMaxScale": 1.5
+      }
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 64,
+      "w": 270,
+      "text": "Zoom {cam_zoom} (from {cam_zoom_min} to {cam_zoom_max})"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 86,
+      "w": 270,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 94,
+      "w": 270,
+      "text": "Character actions"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 114,
+      "w": 130,
+      "text": "Nearest monster",
+      "action": {
+        "type": "target",
+        "range": 30
+      }
+    },
+    {
+      "type": "button",
+      "x": 140,
+      "y": 114,
+      "w": 130,
+      "text": "Talk to NPC",
+      "action": {
+        "type": "talk",
+        "range": 30
+      }
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 136,
+      "w": 130,
+      "text": "Stop",
+      "action": {
+        "type": "stop"
+      }
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 160,
+      "w": 24,
+      "text": "X:"
+    },
+    {
+      "type": "edit",
+      "x": 24,
+      "y": 158,
+      "w": 50,
+      "h": 22,
+      "var": "cx",
+      "text": "50"
+    },
+    {
+      "type": "label",
+      "x": 84,
+      "y": 160,
+      "w": 24,
+      "text": "Y:"
+    },
+    {
+      "type": "edit",
+      "x": 104,
+      "y": 158,
+      "w": 50,
+      "h": 22,
+      "var": "cy",
+      "text": "50"
+    },
+    {
+      "type": "button",
+      "x": 164,
+      "y": 160,
+      "w": 106,
+      "text": "Go there",
+      "action": {
+        "type": "walk",
+        "x": "{var:cx}",
+        "y": "{var:cy}"
+      }
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 190,
+      "w": 270,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 198,
+      "w": 270,
+      "text": "Map {map}, I'm at {x}, {y}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 216,
+      "w": 270,
+      "text": "Monsters {monsters}, players {players}, NPCs {npcs}, items {items}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 234,
+      "w": 270,
+      "text": "Nearest: {nearest}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 252,
+      "w": 270,
+      "text": "Server {server}, channel {channel}"
+    }
+  ]
+}

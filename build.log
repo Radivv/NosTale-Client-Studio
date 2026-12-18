@@ -1,0 +1,27 @@
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule D:/a/RG-Client-Studio/RG-Client-Studio/CMakeLists.txt
+  main.cpp
+  Diag.cpp
+  GameMemory.cpp
+  Demo.cpp
+  WindowLoader.cpp
+  Tracker.cpp
+  Collection.cpp
+  Extras.cpp
+  Lang.cpp
+  Looks.cpp
+  Workshop.cpp
+  Discord.cpp
+  GameApi.cpp
+  TrampolineHook.cpp
+  PacketManager.cpp
+  ColorManager.cpp
+  ServChanManager.cpp
+  WidgetKit.cpp
+  Slider.cpp
+  Dropdown.cpp
+     Creating library D:/a/RG-Client-Studio/RG-Client-Studio/build/Release/EWSF.lib and object D:/a/RG-Client-Studio/RG-Client-Studio/build/Release/EWSF.exp
+  EWSF.vcxproj -> D:\a\RG-Client-Studio\RG-Client-Studio\build\Release\EWSF.EWS
+  Building Custom Rule D:/a/RG-Client-Studio/RG-Client-Studio/CMakeLists.txt

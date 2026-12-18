@@ -1,0 +1,100 @@
+{
+  "id": "wardrobe",
+  "title": "Wardrobe",
+  "x": 280,
+  "y": 90,
+  "w": 370,
+  "h": 260,
+  "close": true,
+  "hotkey": "SHIFT+F3",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 330,
+      "text": "Your costumes, wings and hats in the backpack: {look_count_mine}"
+    },
+    {
+      "type": "dropdown",
+      "x": 4,
+      "y": 20,
+      "w": 330,
+      "var": "mine",
+      "source": "my_costumes",
+      "text": "Choose from backpack…",
+      "filter": true,
+      "rows": 10
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 50,
+      "w": 330,
+      "text": "{look_mine_name@mine}"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 74,
+      "w": 105,
+      "text": "Try on",
+      "action": {
+        "type": "tryon",
+        "slot": "auto",
+        "vnum": "{look_mine_vnum@mine}"
+      }
+    },
+    {
+      "type": "button",
+      "x": 115,
+      "y": 74,
+      "w": 105,
+      "text": "Wear",
+      "action": {
+        "type": "wear",
+        "vnum": "{look_mine_vnum@mine}"
+      }
+    },
+    {
+      "type": "button",
+      "x": 226,
+      "y": 74,
+      "w": 105,
+      "text": "Undo try-on",
+      "action": {
+        "type": "tryon_reset"
+      }
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 104,
+      "w": 330,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 110,
+      "w": 330,
+      "text": "“Try on” – only on your screen."
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 128,
+      "w": 330,
+      "text": "“Wear” – really equips the item from your backpack."
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 146,
+      "w": 330,
+      "text": "Trying on: {look_tried}"
+    }
+  ]
+}
