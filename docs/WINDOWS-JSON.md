@@ -2,7 +2,7 @@
 
 The mod loads every `*.json` file from the `RGWindows` folder inside the game folder (e.g. `C:\Nostale\RGWindows\`).
 The folder is checked every second: a new or changed file builds its window right away, a deleted file hides it. No game restart needed.
-The easiest way to make them is **RG Widget Studio** (`tools/studio/index.html`). Ready-made examples live in `examples/RGWindows`.
+The easiest way to make them is **RG Widget Studio** (`docs/studio/index.html`). Ready-made examples live in `examples/RGWindows`.
 
 Contents: [Window](#window) · [Elements](#elements) · [Live data](#live-data) · [Actions](#actions) · [Server replies](#server-replies-onpacket) · [Events](#events) · [Translations](#translations) · [Troubleshooting](#troubleshooting)
 

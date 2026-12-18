@@ -286,7 +286,6 @@
   "Notification": "Bildirim",
   "Notifications": "Bildirimler",
   "On / off": "Aç / kapat",
-  "Once a day, the server gives the reward.": "Günde bir kez, ödülü sunucu verir.",
   "Only you see this – nothing goes to the server.": "Bunu sadece sen görürsün – sunucuya bir şey gitmez.",
   "Outfits": "Kıyafetler",
   "PAUSED": "DURAKLATILDI",
@@ -506,7 +505,8 @@
   "“Simulate” fakes the server reply, sends nothing.": "\"Simüle et\" sunucu yanıtını taklit eder, bir şey göndermez.",
   "“Try on” – only on your screen.": "\"Dene\" – sadece senin ekranında.",
   "“Wear” – really equips the item from your backpack.": "\"Giy\" – eşyayı çantadan gerçekten giyer.",
-  "◀ rotate": "◀ döndür"
+  "◀ rotate": "◀ döndür",
+  "One spin per day.": "Günde bir çevirme."
  },
  "tips": [
   "Ctrl+1…8 eşya çubuğundaki eşyaları kullanır (Num 5).",

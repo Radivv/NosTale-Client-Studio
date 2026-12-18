@@ -274,7 +274,6 @@
   "Notification": "Oznámení",
   "Notifications": "Oznámení",
   "On / off": "Zap / vyp",
-  "Once a day, the server gives the reward.": "Jednou denně, odměnu dává server.",
   "Only you see this – nothing goes to the server.": "Vidíš to jen ty – nic nejde na server.",
   "Outfits": "Oblečení",
   "Packet viewer": "Prohlížeč paketů",
@@ -485,7 +484,8 @@
   "“Simulate” fakes the server reply, sends nothing.": "„Simulovat“ předstírá odpověď serveru, nic neposílá.",
   "“Try on” – only on your screen.": "„Vyzkoušet“ – jen na tvé obrazovce.",
   "“Wear” – really equips the item from your backpack.": "„Obléct“ – opravdu obleče předmět z batohu.",
-  "◀ rotate": "◀ otočit"
+  "◀ rotate": "◀ otočit",
+  "One spin per day.": "Jedno točení denně."
  },
  "tips": [
   "Ctrl+1…8 použije předměty z lišty předmětů (Num 5).",

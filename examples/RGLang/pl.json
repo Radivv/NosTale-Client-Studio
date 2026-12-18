@@ -337,7 +337,6 @@
   "Notification": "Dymek",
   "Notifications": "Powiadomienia",
   "On / off": "Włącz / wyłącz",
-  "Once a day, the server gives the reward.": "Raz dziennie, nagrodę daje serwer.",
   "Only you see this – nothing goes to the server.": "Widzisz to tylko Ty – nic nie idzie na serwer.",
   "Outfits": "Stroje",
   "PAUSED": "PAUZA",
@@ -613,7 +612,8 @@
   "“Simulate” fakes the server reply, sends nothing.": "„Symuluj” udaje odpowiedź serwera, nic nie wysyła.",
   "“Try on” – only on your screen.": "„Przymierz” – tylko na Twoim ekranie.",
   "“Wear” – really equips the item from your backpack.": "„Załóż” – naprawdę zakłada przedmiot z plecaka.",
-  "◀ rotate": "◀ obróć"
+  "◀ rotate": "◀ obróć",
+  "One spin per day.": "Jeden obrót dziennie."
  },
  "tips": [
   "Ctrl+1…8 używa przedmiotów z paska przedmiotów (Num 5).",

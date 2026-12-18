@@ -1,108 +1,208 @@
-# RG-NosSDK
+<p align="center"><img src="docs/images/hero.png" alt="RG Client Studio: game-style windows for the NosTale client" width="100%"></p>
 
-Własny mod klienta NosTale: nowe okna w stylu gry, czytanie i wysyłanie pakietów, przeciąganie przedmiotów do własnych okien, zmiany wyglądu mapy.
-Działa **bez zewnętrznych programów** (bez NosBoost i bez injectora): klient sam wczytuje plik `EWSF.EWS` przy starcie.
+<h1 align="center">RG Client Studio</h1>
 
-Repo łączy i **naprawia** trzy otwarte projekty (wszystkie na licencji MIT):
+<p align="center">
+A client mod for <b>NosTale 0.9.3.3263</b> private servers: new game-style windows defined in JSON files,<br>
+a drag-and-drop <b>Widget Studio</b> to design them, and 40 ready-made features for players and server owners.
+</p>
 
-| Skąd | Co bierzemy |
-|---|---|
-| [NosTaleSDK](https://github.com/ApourtArtt/NosTaleSDK) (ApourtArtt) | pakiety, mgła, serwer i kanał. Poprawione pod nowego klienta, szczegóły w [docs/POPRAWKI.md](docs/POPRAWKI.md) |
-| [NosSDK](https://github.com/bazizyon/NosSDK_-NosBoost-) (bazizyon) | aktualne układy okien i obiektów gry |
-| [NosBoost-ModKit](https://github.com/bazizyon/NosBoost-ModKit) (bazizyon) | gotowe kontrolki: suwak, lista, pole tekstowe, okno z zakładkami |
-| [nlohmann/json](https://github.com/nlohmann/json) 3.11.3 | czytanie plików okien |
-| [NosBoost-ControllerSupport](https://github.com/bazizyon/NosBoost-ControllerSupport) (bazizyon) | wzorce funkcji gry: kamera, zaznaczanie, chodzenie, stop, rozmowa z NPC |
+<p align="center">
+<a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-d6aa4c"></a>
+<img alt="Platform: Windows x86" src="https://img.shields.io/badge/platform-Windows%20x86-1b2436">
+<img alt="Client 0.9.3.3263" src="https://img.shields.io/badge/NosTale%20client-0.9.3.3263-1b2436">
+<img alt="C++ 23" src="https://img.shields.io/badge/C%2B%2B-23-1b2436">
+<img alt="8 languages" src="https://img.shields.io/badge/languages-8-1b2436">
+</p>
 
-Sprawdzone na kliencie **0.9.3.3263** (NostaleClientX.exe), grudzień 2026.
+---
 
-## Co jest w środku
+## What it is
 
-**Okna z plików JSON.** Wrzucasz plik do `C:\Nostale\RGWindows\`, a okno pojawia się w grze i odświeża samo po każdej zmianie pliku.
-Okna projektuje się myszką w **RG Widget Studio** (`tools/studio/index.html`), które zapisuje gotowy plik.
-Format: [docs/OKNA-JSON.md](docs/OKNA-JSON.md). Gotowe przykłady w `examples/RGWindows`:
+RG Client Studio is a DLL that the NosTale client loads by itself at startup (as its splash-screen module `EWSF.EWS`), so it needs **no injector and no third-party loader**. Once in game it:
 
-| Plik | Klawisz | Co pokazuje |
+* builds **windows from JSON files** (`RGWindows\*.json`) that look like native game windows, and **rebuilds them live** a second after you save the file;
+* fills those windows with **live data** from packets and game memory (`{gold}`, `{dps}`, `{boss_hp}`, `{top1_name}`… more than 300 placeholders);
+* runs **actions** from buttons, sliders, slots and hotkeys: packets to the game or the server, camera, fog, target, walk, try-on, screenshots…
+* talks to the server through a small set of **`rg_*` packets**, so a private server can drive achievements, rankings, polls, events, wheels and more without touching the client again.
+
+The **RG Widget Studio** is a single HTML page: drag elements onto a game-style window, see it with sample data, and download the finished JSON file.
+
+<p align="center"><img src="docs/images/studio.png" alt="RG Widget Studio editing the wheel of fortune window" width="100%"></p>
+
+## Features
+
+| For players | For server owners | For presentations |
 |---|---|---|
-| `statystyki.json` | F5 | obrażenia, DPS, krytyki, zabite potwory, EXP i złoto na godzinę (widoczne od startu) |
-| `raport.json` | F4 | raport z rajdu: czas, rekord, podium obrażeń, najmocniejszy cios, Twój wynik; pokazuje się sam po zabiciu bossa |
-| `pakiety.json` | F6 | podgląd pakietów na żywo z filtrem i pauzą |
-| `sterowanie.json` | F2 | kamera (obrót, kąt, zoom, dalsze oddalenie), najbliższy potwór, rozmowa z NPC, idź na pole, stop, obiekty na mapie |
-| `inspektor.json` | F3 | klasa, położenie i ścieżka elementu gry pod myszką |
-| `pokaz.json` | F9 | wszystkie kontrolki, ulepszanie z losowaniem, dane na żywo, mgła |
-| `ulepszanie.json` | F7 | okno ulepszania karty ze slotem, paskami szans i licznikiem |
-| `sesja.json` | F8 | godzina, złoto, poziom, EXP, mapa |
-| `serwer_demo.json` | F11 | okno, które wysyła pakiet na serwer i reaguje na jego odpowiedź |
+| Session stats with DPS, EXP/h, gold/h and time to level | Achievements and daily tasks counted by the server | Showcase mode with sample data in every window |
+| Raid report with damage podium and boss record | Ranking lists, polls and quick votes with live results | Seven ready screenshot scenes (Alt+F1…F7) |
+| Loot log, quest helper, bestiary, monster encyclopedia | Event bar with countdown and a weekly event calendar | Screenshot with the server logo (Ctrl+P) |
+| Skill keybinds (Alt+1…6) and a quick item bar (Ctrl+1…8) | Login reward calendar, news and loading tips | Cinema mode with camera rotation (Ctrl+K) |
+| Buff timers, party window, boss HP warnings | Admin panel with live server stats | Christmas and night themes with snow |
+| Fitting room and wardrobe for every costume in the game | Upgrade manager, SP perfection, equipment betting, wheel of fortune | Day/night fog and fog colour from the server |
+| Item descriptions on hover, upgrade calculator | Discord Rich Presence with a "Join the server" button | Tutorial with a gold frame around game elements |
 
-Klawisze F działają też w samej grze, więc jeśli któryś koliduje, zmień go w Studiu.
+Every window is a plain JSON file, so you can restyle, translate or remove any of them, or build new ones in the Studio.
 
-Starsze, wbudowane okno **RG.LAB Demo** (F10, domyślnie wyłączone w `RGMod.ini`) ma cztery zakładki:
+## Screenshots
 
-1. **Kontrolki**: pole wyboru, suwak z paskiem postępu, lista rozwijana, pole tekstowe, komunikat w grze.
-2. **Ulepszanie**: przykładowe okno ulepszania karty z paskami szans, przyciskami x1/x5/x10 i licznikiem (symulacja, nic nie idzie na serwer) oraz slot, do którego przeciąga się przedmiot z plecaka.
-3. **Pakiety**: złoto, poziom, ostatni drop i podgląd pakietów na żywo; podsunięcie grze własnego pakietu.
-4. **Świat**: numer mapy, pozycja, serwer i kanał, kolor mgły.
+These images come from the Studio preview, which draws the windows with the same layout and sample data the mod uses in game.
 
-Okno pokazuje się po wejściu na postać. Da się je przesuwać, a **F10** je chowa i pokazuje.
+| | | |
+|:-:|:-:|:-:|
+| <img src="docs/images/windows/achievements.png" width="260" alt="Achievements"><br>Achievements | <img src="docs/images/windows/raid_report.png" width="260" alt="Raid report"><br>Raid report | <img src="docs/images/windows/fitting_room.png" width="260" alt="Fitting room"><br>Fitting room |
+| <img src="docs/images/windows/fortune_wheel.png" width="260" alt="Wheel of fortune"><br>Wheel of fortune | <img src="docs/images/windows/poll.png" width="260" alt="Server poll"><br>Server poll | <img src="docs/images/windows/upgrade_manager.png" width="260" alt="Upgrade manager"><br>Upgrade manager |
+| <img src="docs/images/windows/settings.png" width="260" alt="Settings"><br>Settings (F10) | <img src="docs/images/windows/stats.png" width="260" alt="Session statistics"><br>Session statistics | <img src="docs/images/windows/login_calendar.png" width="260" alt="Login rewards"><br>Login rewards |
+| <img src="docs/images/windows/betting.png" width="260" alt="Equipment betting"><br>Equipment betting | <img src="docs/images/windows/encyclopedia.png" width="260" alt="Monster encyclopedia"><br>Monster encyclopedia | <img src="docs/images/windows/party.png" width="260" alt="Party"><br>Party |
 
-## Instalacja
+All 27 window previews are in [`docs/images/windows`](docs/images/windows).
 
-1. Pobierz `EWSF.EWS` i `RGMod.ini` z zakładki **Releases** albo z najnowszego buildu w **Actions**, a do tego folder `examples/RGWindows`.
-2. W folderze gry (np. `C:\Nostale`) zrób kopię oryginalnego `EWSF.EWS`, np. jako `EWSF_ORYGINAL.EWS`.
-3. Wrzuć oba pliki do folderu gry, nadpisując `EWSF.EWS`, a folder `RGWindows` obok nich.
-4. Uruchom grę. Co się dzieje, mod zapisuje w pliku `RGMod.log` w folderze gry.
+## Quick start
 
-Powrót do oryginału: usuń `EWSF.EWS` i zmień nazwę `EWSF_ORYGINAL.EWS` z powrotem na `EWSF.EWS`.
+1. Download a release (or build it, see below) and copy into the game folder (e.g. `C:\Nostale\`):
+   `EWSF.EWS`, `RGMod.ini`, and the folders `RGWindows`, `RGData`, `RGLang`.
+   **Back up the original `EWSF.EWS` first**, it is the client's splash module.
+2. (Optional) Generate item, monster, quest and map names from your own client files, see [Game names](#game-names).
+3. Start the game. Press **F10** for Settings: language, theme, showcase mode, the list of windows and test buttons.
 
-> Mod działa wewnątrz gry. Używaj go tylko tam, gdzie jest to dozwolone, np. na prywatnym serwerze za zgodą właściciela.
-> Na oficjalnych serwerach Gameforge modyfikowanie klienta jest zabronione regulaminem.
+Hotkeys at a glance:
 
-## Ustawienia: `RGMod.ini`
-
-Każdą funkcję można wyłączyć (0) bez przebudowy. Zmiany działają po ponownym uruchomieniu gry.
-
-| Klucz | Co robi |
+| Keys | Windows |
 |---|---|
-| `window` | wbudowane okno RG.LAB Demo (domyślnie 0) |
-| `packets` | czytanie i wysyłanie pakietów |
-| `map` | kolor mgły |
-| `servchan` | numer serwera i kanału |
-| `items` | przeciąganie przedmiotów do okna demo |
-| `windows` | okna z plików `RGWindows\*.json` |
-| `early` | okno już na ekranie logowania (tylko do testów) |
+| F2 … F12 | Controls, Inspector, Raid report, Session stats, Packet viewer, Card upgrade, Session, Showcase, **Settings**, Server demo, Loot log |
+| Shift+F1 … F9 | Encyclopedia, Fitting room, Wardrobe, Event calendar, Poll, Upgrade manager, SP perfection, Betting, Wheel of fortune |
+| Num 1 … 9 | Quests, Bestiary, Achievements, Skill keys, Item bar, Daily tasks, Ranking, Login rewards, Upgrade calculator |
+| Alt+1…6 · Ctrl+1…8 | skills · items from the quick bar |
+| Ctrl+K · Ctrl+P · Ctrl+F12 · Alt+F1…F7 | cinema mode · screenshot · admin panel · screenshot scenes |
 
-## Budowanie
+Any hotkey can be changed in the window's file (`"hotkey"`).
 
-Wymaga Windows, Visual Studio 2022 (C++) i CMake. Build musi być **32-bitowy**.
+## RG Widget Studio
+
+Open [`docs/studio/index.html`](docs/studio/index.html) in any browser (it works offline). If GitHub Pages is enabled for the `docs` folder, it is also online at `https://<user>.github.io/<repo>/studio/`.
+
+* 9 element types: label, button, checkbox, slider, dropdown, text field, progress bar, rectangle, item slot; plain or tabbed windows.
+* All 40 windows of the mod as templates.
+* Live preview with sample data, undo, keyboard nudging, copy / paste / download JSON.
+* An action editor with one-click snippets for every action type.
+
+The file format is documented in [docs/WINDOWS-JSON.md](docs/WINDOWS-JSON.md).
+
+A minimal window:
+
+```json
+{
+  "id": "hello",
+  "title": "Hello",
+  "x": 120, "y": 120, "w": 260, "h": 120,
+  "close": true,
+  "hotkey": "F9",
+  "widgets": [
+    { "type": "label",  "x": 4, "y": 4,  "w": 230, "text": "Gold: {gold}   Level: {level}" },
+    { "type": "button", "x": 4, "y": 30, "w": 120, "text": "Say hi",
+      "action": { "type": "info", "text": "Hello from RG Client Studio!" } }
+  ]
+}
+```
+
+Drop it into `RGWindows\` while the game is running and press F9.
+
+## For server owners
+
+Everything the server decides arrives as `rg_…` packets; clients without the mod simply ignore them.
+
+```
+rg_ach_def foxes_100 100 Fox terror|Defeat 100 Foxes|Fox costume
+rg_ach foxes_100 37
+rg_event invasion 1800 1200 Demon Invasion
+rg_poll p1 120 Which event on Saturday?|Double EXP|Demon Invasion|PvP Tournament
+rg_rank bosses 1 Radiv 1204
+```
+
+* Full list with directions and examples: [docs/SERVER-PACKETS.md](docs/SERVER-PACKETS.md)
+* Achievements walkthrough with a C# emulator sketch: [docs/SERVER-ACHIEVEMENTS.md](docs/SERVER-ACHIEVEMENTS.md)
+* Discord status: [docs/DISCORD.md](docs/DISCORD.md)
+
+Rewards, rolls and permissions are always decided **on the server**; the client only displays them, so a tampered client gains nothing.
+Every window has a **Test** tab that fakes the server replies, so the look can be checked before the server side exists.
+
+A multilingual user guide for players and owners (English, Polski, Deutsch, Français, Español, Italiano) is in [`docs/site/index.html`](docs/site/index.html).
+
+<p align="center"><img src="docs/images/guide.png" alt="Multilingual user guide with the hotkey map" width="85%"></p>
+
+## Building
+
+Requirements: Windows, Visual Studio 2022 (MSVC, C++ desktop workload), CMake 3.20+. The DLL must be **32-bit**.
 
 ```bat
 cmake -S . -B build -A Win32
 cmake --build build --config Release
 ```
 
-Wynik: `build\Release\EWSF.EWS`. Każdy push na GitHub buduje się sam w **Actions**, a tag `v*` (np. `v0.1.0`) tworzy wydanie w **Releases**.
+The output is `build\Release\EWSF.EWS`. GitHub Actions ([`.github/workflows/build.yml`](.github/workflows/build.yml)) builds every push, packs `dist/` with the example files and attaches them to releases for `v*` tags.
 
-## Budowa repo
+### Game names
 
-```
-src/loader/   start moda, pamięć gry, diagnostyka, praca na wątku gry
-src/windows/  okna z plików JSON (RGWindows)
-src/features/ statystyki z pakietów, rajd, podgląd pakietów, inspektor (Tracker)
-src/game/     wywołania funkcji gry: kamera, cel, chodzenie, NPC (GameApi)
-src/demo/     wbudowane okno RG.LAB Demo i wspólne narzędzia (Shared.h)
-tools/studio/ RG Widget Studio: edytor okien (jedna strona HTML)
-examples/     gotowe okna JSON
-src/core/     pakiety, mgła, serwer (z NosTaleSDK, poprawione)
-third_party/  NosSDK (jedna poprawka w TList.h), WidgetKit, nlohmann/json (MIT)
-config/       domyślne RGMod.ini
-docs/         POPRAWKI.md, KLIENT-3263.md
+Names of items, monsters, quests, skills, maps and costumes are Gameforge content, so they are **not in this repository**. Generate them from your own client:
+
+```bat
+python tools\data\nosx.py C:\Nostale\NostaleData\NSgtdData.NOS gtd
+python tools\data\nosx.py C:\Nostale\NostaleData\NSlangData_UK.NOS lang
+python tools\data\make_rgdata.py gtd lang C:\Nostale\RGData uk
 ```
 
-## Co dalej
+Other languages go into `RGData\<code>\` (e.g. `make_rgdata.py gtd lang_pl C:\Nostale\RGData\pl pl`). Without these files the windows still work and show item numbers instead of names.
 
-- filtr dropu i paski HP nad potworami
-- przeróbki istniejących okien gry (dolny pasek, bazar)
-- skrzydła, aury, tekstury, własne obrazki PNG w oknach
-- ładowanie modów z folderu `mods`
-- połączenie z RGBot
+## Project layout
 
-Lista zmian: [CHANGELOG.md](CHANGELOG.md).
+```
+src/
+  loader/     DLL entry, game memory manager bridge, crash diagnostics
+  core/       packet hooks, fog, server/channel (from NosTaleSDK, fixed for 3263)
+  game/       game function calls: camera, target, walk, talk
+  windows/    JSON window loader, actions, placeholders, per-character layout
+  features/   Tracker, Collection, Extras, Looks, Workshop, Lang, Discord
+  demo/       built-in RG.LAB Demo window and shared helpers
+examples/
+  RGWindows/  40 window files      RGData/  data and sample files      RGLang/  translations
+docs/
+  studio/     RG Widget Studio     site/    user guide     images/  screenshots
+  WINDOWS-JSON.md  SERVER-PACKETS.md  SERVER-ACHIEVEMENTS.md  DISCORD.md  CLIENT-3263.md  FIXES.md
+tools/
+  data/       .NOS unpacker and name table generator      site/  guide generator
+third_party/  NosSDK, WidgetKit, nlohmann/json (MIT)
+```
+
+## Languages
+
+English is built in. `RGLang` holds Polski, Deutsch, Français, Español, Italiano, Čeština and Türkçe; each file maps the English text to its translation, placeholders included. Switch in Settings (F10) without restarting; the choice is saved per character. To add a language, copy `de.json`, translate the values and pick it in Settings.
+
+## Status
+
+* Tested in game on client 0.9.3.3263 (December 2026): startup, JSON windows with hot reload, all control types, live data, item drag and drop, packets, fog, clean exit.
+* Features added after that (0.3 – 0.9) build cleanly in CI and are checked in the Studio preview, but are **not yet verified in game**. Packet formats for `u_s`, `u_i`, `bf`, `qstlist`, `pinit` and the `eq` look list follow OpenNos and may need adjusting for other clients or emulators.
+* Only the 0.9.3.3263 client is supported. Memory offsets are found by pattern, but class layouts are version-specific, see [docs/CLIENT-3263.md](docs/CLIENT-3263.md).
+
+## Credits
+
+This project stands on the work of these open-source authors. Thank you!
+
+| Project | Author | What it gave this project | Licence |
+|---|---|---|---|
+| [NosTaleSDK](https://github.com/ApourtArtt/NosTaleSDK) (V1, ClientModding) | ApourtArtt | packet send/receive hooks, fog and server/channel managers; fixed for client 3263 (see [docs/FIXES.md](docs/FIXES.md)) | MIT, [`third_party/LICENSE-NosTaleSDK-ApourtArtt`](third_party/LICENSE-NosTaleSDK-ApourtArtt) |
+| [NosSDK](https://github.com/bazizyon/NosSDK_-NosBoost-) | bazizyon | up-to-date layouts of the game's window and object classes (only `classes/TList.h` changed) | MIT, [`third_party/nossdk/LICENSE`](third_party/nossdk/LICENSE) |
+| [NosBoost-ModKit](https://github.com/bazizyon/NosBoost-ModKit) (WidgetKit) | bazizyon | slider, dropdown, text field and tabbed window controls (unchanged) | MIT, [`third_party/widgetkit/LICENSE`](third_party/widgetkit/LICENSE) |
+| [NosBoost-ControllerSupport](https://github.com/bazizyon/NosBoost-ControllerSupport) | bazizyon | patterns and calling conventions for camera, targeting, walking, stop and NPC talk (rewritten in `src/game/GameApi.cpp`) | MIT, [`third_party/LICENSE-ControllerSupport-bazizyon`](third_party/LICENSE-ControllerSupport-bazizyon) |
+| [nlohmann/json](https://github.com/nlohmann/json) 3.11.3 | Niels Lohmann | JSON parsing (unchanged) | MIT, [`third_party/nlohmann/LICENSE.MIT`](third_party/nlohmann/LICENSE.MIT) |
+| [OpenNos](https://github.com/OpenNos/OpenNos) | OpenNos contributors | reference only: packet formats and the sample upgrade chances in `RGData/upgrades.json`; no code copied | — |
+
+Also: the NosTale modding community, whose public notes on the client and its `.NOS` archive format made the data tools possible, and the Discord developer documentation for the Rich Presence IPC protocol.
+
+## Disclaimer
+
+This is an unofficial fan project. It is **not affiliated with, endorsed or sponsored by Gameforge or Entwell**. NosTale is a trademark of its respective owners. The repository contains no game files, art or text; game names are generated locally from a client you already have.
+Modifying the game client may break the terms of service of official servers. Use this project only on private servers whose owners allow it, and at your own risk.
+
+## Licence
+
+[MIT](LICENSE) © 2026 RG.LAB. Third-party code keeps its own MIT licences listed above.

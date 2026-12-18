@@ -296,7 +296,6 @@
   "Notification": "Hinweis",
   "Notifications": "Hinweise",
   "On / off": "An / aus",
-  "Once a day, the server gives the reward.": "Einmal am Tag, die Belohnung gibt der Server.",
   "Only you see this – nothing goes to the server.": "Nur du siehst das – nichts geht an den Server.",
   "Outfits": "Outfits",
   "PAUSED": "PAUSE",
@@ -518,7 +517,8 @@
   "“Simulate” fakes the server reply, sends nothing.": "„Simulieren“ täuscht die Serverantwort vor, sendet nichts.",
   "“Try on” – only on your screen.": "„Anprobieren“ – nur auf deinem Bildschirm.",
   "“Wear” – really equips the item from your backpack.": "„Anziehen“ – legt das Item wirklich an.",
-  "◀ rotate": "◀ drehen"
+  "◀ rotate": "◀ drehen",
+  "One spin per day.": "Ein Dreh pro Tag."
  },
  "tips": [
   "Strg+1…8 benutzt die Items deiner Item-Leiste (Num 5).",

@@ -284,7 +284,6 @@
   "Notification": "Notificación",
   "Notifications": "Notificaciones",
   "On / off": "Sí / no",
-  "Once a day, the server gives the reward.": "Una vez al día, la recompensa la da el servidor.",
   "Only you see this – nothing goes to the server.": "Solo tú lo ves – nada va al servidor.",
   "Outfits": "Trajes",
   "PAUSED": "PAUSA",
@@ -504,7 +503,8 @@
   "“Simulate” fakes the server reply, sends nothing.": "«Simular» imita la respuesta del servidor, no envía nada.",
   "“Try on” – only on your screen.": "«Probar» – solo en tu pantalla.",
   "“Wear” – really equips the item from your backpack.": "«Equipar» – equipa de verdad el objeto de la mochila.",
-  "◀ rotate": "◀ girar"
+  "◀ rotate": "◀ girar",
+  "One spin per day.": "Un giro al día."
  },
  "tips": [
   "Ctrl+1…8 usa los objetos de tu barra (Num 5).",
