@@ -191,12 +191,12 @@ This project stands on the work of these open-source authors. Thank you!
 
 | Project | Author | What it gave this project | Licence |
 |---|---|---|---|
-| [NosTaleSDK](https://github.com/ApourtArtt/NosTaleSDK) (V1, ClientModding) | ApourtArtt | packet send/receive hooks, fog and server/channel managers; fixed for client 3263 (see [docs/FIXES.md](docs/FIXES.md)) | MIT, [`third_party/LICENSE-NosTaleSDK-ApourtArtt`](third_party/LICENSE-NosTaleSDK-ApourtArtt) |
+| [NosTaleSDK](https://github.com/ApourtArtt/NosTaleSDK/tree/V1) (`V1` branch, ClientModding) | ApourtArtt | packet send/receive hooks, fog and server/channel managers; fixed for client 3263 (see [docs/FIXES.md](docs/FIXES.md)) | MIT (licence file of the `V1` branch), [`third_party/LICENSE-NosTaleSDK-ApourtArtt`](third_party/LICENSE-NosTaleSDK-ApourtArtt) |
 | [NosSDK](https://github.com/bazizyon/NosSDK_-NosBoost-) | bazizyon | up-to-date layouts of the game's window and object classes (only `classes/TList.h` changed) | MIT, [`third_party/nossdk/LICENSE`](third_party/nossdk/LICENSE) |
 | [NosBoost-ModKit](https://github.com/bazizyon/NosBoost-ModKit) (WidgetKit) | bazizyon | slider, dropdown, text field and tabbed window controls (unchanged) | MIT, [`third_party/widgetkit/LICENSE`](third_party/widgetkit/LICENSE) |
 | [NosBoost-ControllerSupport](https://github.com/bazizyon/NosBoost-ControllerSupport) | bazizyon | patterns and calling conventions for camera, targeting, walking, stop and NPC talk (rewritten in `src/game/GameApi.cpp`) | MIT, [`third_party/LICENSE-ControllerSupport-bazizyon`](third_party/LICENSE-ControllerSupport-bazizyon) |
 | [nlohmann/json](https://github.com/nlohmann/json) 3.11.3 | Niels Lohmann | JSON parsing (unchanged) | MIT, [`third_party/nlohmann/LICENSE.MIT`](third_party/nlohmann/LICENSE.MIT) |
-| [OpenNos](https://github.com/OpenNos/OpenNos) | OpenNos contributors | reference only: packet formats and the sample upgrade chances in `RGData/upgrades.json`; no code copied | — |
+| [OpenNos](https://github.com/OpenNos/OpenNos) | OpenNos contributors | reference only: packet formats and the sample upgrade chances in `RGData/upgrades.json`; no code copied | GPL-2.0 (no code used, so it does not apply here) |
 
 Also: the NosTale modding community, whose public notes on the client and its `.NOS` archive format made the data tools possible, and the Discord developer documentation for the Rich Presence IPC protocol.
 
@@ -207,4 +207,4 @@ Modifying the game client may break the terms of service of official servers. Us
 
 ## Licence
 
-[MIT](LICENSE) © 2026 RG.LAB. Third-party code keeps its own MIT licences listed above.
+[MIT](LICENSE) © 2026 RG.LAB. Third-party code keeps its own MIT licences listed above. Only the `V1` branch of NosTaleSDK was used: it carries an MIT licence; the newer default branch of that repository has no licence file, so no code was taken from it.
