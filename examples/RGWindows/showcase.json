@@ -1,0 +1,356 @@
+{
+  "id": "showcase",
+  "title": "RG.LAB Showcase",
+  "x": 60,
+  "y": 110,
+  "w": 440,
+  "h": 380,
+  "close": true,
+  "hotkey": "F9",
+  "visible": false,
+  "pages": [
+    {
+      "title": "Controls",
+      "widgets": [
+        {
+          "type": "checkbox",
+          "x": 4,
+          "y": 0,
+          "w": 200,
+          "text": "Show power bar",
+          "var": "bar",
+          "checked": true
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 28,
+          "w": 60,
+          "text": "Power:"
+        },
+        {
+          "type": "slider",
+          "x": 60,
+          "y": 26,
+          "w": 200,
+          "var": "power",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "value": 40,
+          "suffix": "%"
+        },
+        {
+          "type": "progress",
+          "x": 4,
+          "y": 56,
+          "w": 300,
+          "h": 14,
+          "value": "{var:power}",
+          "max": 100,
+          "color": "#3cc83c"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 84,
+          "w": 60,
+          "text": "Class:"
+        },
+        {
+          "type": "dropdown",
+          "x": 60,
+          "y": 84,
+          "w": 120,
+          "text": "Choose",
+          "var": "class",
+          "items": [
+            "Swordsman",
+            "Archer",
+            "Mage",
+            "Martial artist"
+          ]
+        },
+        {
+          "type": "label",
+          "x": 200,
+          "y": 84,
+          "w": 200,
+          "text": "Selected: {var:class}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 116,
+          "w": 60,
+          "text": "Text:"
+        },
+        {
+          "type": "edit",
+          "x": 60,
+          "y": 114,
+          "w": 200,
+          "h": 22,
+          "var": "text",
+          "text": "Hello from RG.LAB"
+        },
+        {
+          "type": "button",
+          "x": 270,
+          "y": 116,
+          "w": 130,
+          "text": "Show in game",
+          "action": {
+            "type": "info",
+            "text": "{var:text}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 150,
+          "w": 180,
+          "text": "In-game message",
+          "action": {
+            "type": "info",
+            "text": "RG.LAB: works! Power {var:power}%"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Upgrading",
+      "widgets": [
+        {
+          "type": "slot",
+          "x": 4,
+          "y": 0,
+          "onDrop": {
+            "type": "info",
+            "text": "Inserted: {slot}"
+          }
+        },
+        {
+          "type": "label",
+          "x": 60,
+          "y": 14,
+          "w": 330,
+          "text": "In slot: {slot}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 56,
+          "w": 160,
+          "text": "Success 40%"
+        },
+        {
+          "type": "progress",
+          "x": 4,
+          "y": 74,
+          "w": 200,
+          "h": 10,
+          "value": "40",
+          "color": "#3cc83c"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 90,
+          "w": 160,
+          "text": "Fail 40%"
+        },
+        {
+          "type": "progress",
+          "x": 4,
+          "y": 108,
+          "w": 200,
+          "h": 10,
+          "value": "40",
+          "color": "#3c6ee6"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 124,
+          "w": 160,
+          "text": "Destroy 20%"
+        },
+        {
+          "type": "progress",
+          "x": 4,
+          "y": 142,
+          "w": 200,
+          "h": 10,
+          "value": "20",
+          "color": "#dc3232"
+        },
+        {
+          "type": "button",
+          "x": 240,
+          "y": 72,
+          "w": 120,
+          "text": "Upgrade x1",
+          "action": [
+            {
+              "type": "random",
+              "var": "roll",
+              "min": 0,
+              "max": 99
+            },
+            {
+              "type": "if",
+              "var": "roll",
+              "below": 40,
+              "then": [
+                {
+                  "type": "add",
+                  "var": "ok",
+                  "value": 1
+                }
+              ],
+              "else": [
+                {
+                  "type": "if",
+                  "var": "roll",
+                  "below": 80,
+                  "then": [
+                    {
+                      "type": "add",
+                      "var": "fails",
+                      "value": 1
+                    }
+                  ],
+                  "else": [
+                    {
+                      "type": "add",
+                      "var": "boom",
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 170,
+          "w": 400,
+          "text": "Successes {var:ok}   Fails {var:fails}   Destroyed {var:boom}"
+        }
+      ]
+    },
+    {
+      "title": "Live",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 400,
+          "text": "Gold: {gold}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 20,
+          "w": 400,
+          "text": "Level {level}, job {joblevel}, EXP {exp}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 40,
+          "w": 400,
+          "text": "Map {map}, position {x}, {y}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 60,
+          "w": 400,
+          "text": "Last drop: {drop}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 80,
+          "w": 400,
+          "text": "Packets: {recv} received, {send} sent"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 100,
+          "w": 400,
+          "text": "Time {time}"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 400,
+          "text": "Server {server}, channel {channel}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 30,
+          "w": 200,
+          "text": "Fog colour:"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 52,
+          "w": 110,
+          "text": "Red",
+          "action": {
+            "type": "fog",
+            "color": "#ff2828"
+          }
+        },
+        {
+          "type": "button",
+          "x": 124,
+          "y": 52,
+          "w": 110,
+          "text": "Green",
+          "action": {
+            "type": "fog",
+            "color": "#28ff50"
+          }
+        },
+        {
+          "type": "button",
+          "x": 244,
+          "y": 52,
+          "w": 110,
+          "text": "Normal",
+          "action": {
+            "type": "fog",
+            "color": "default"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 90,
+          "w": 260,
+          "text": "99,999,999 gold (screen only)",
+          "action": {
+            "type": "recv",
+            "packet": "gold 99999999 0"
+          }
+        }
+      ]
+    }
+  ]
+}

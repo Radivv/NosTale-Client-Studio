@@ -1,0 +1,386 @@
+{
+  "id": "login_calendar",
+  "title": "Login rewards",
+  "x": 300,
+  "y": 100,
+  "w": 340,
+  "h": 330,
+  "close": true,
+  "hotkey": "NUM8",
+  "visible": false,
+  "showOn": "login_ready",
+  "pages": [
+    {
+      "title": "Week 1",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "{login_state}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 18,
+          "w": 310,
+          "text": "Today: {login_today}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 36,
+          "w": 310,
+          "text": "Tomorrow: {login_tomorrow}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 56,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 62,
+          "w": 310,
+          "text": "{login_d1}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 80,
+          "w": 310,
+          "text": "{login_d2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 98,
+          "w": 310,
+          "text": "{login_d3}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 116,
+          "w": 310,
+          "text": "{login_d4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 134,
+          "w": 310,
+          "text": "{login_d5}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 152,
+          "w": 310,
+          "text": "{login_d6}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 170,
+          "w": 310,
+          "text": "{login_d7}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 196,
+          "w": 150,
+          "text": "Claim reward",
+          "action": {
+            "type": "login_claim"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Week 2",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "{login_state}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 18,
+          "w": 310,
+          "text": "Today: {login_today}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 36,
+          "w": 310,
+          "text": "Tomorrow: {login_tomorrow}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 56,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 62,
+          "w": 310,
+          "text": "{login_d8}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 80,
+          "w": 310,
+          "text": "{login_d9}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 98,
+          "w": 310,
+          "text": "{login_d10}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 116,
+          "w": 310,
+          "text": "{login_d11}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 134,
+          "w": 310,
+          "text": "{login_d12}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 152,
+          "w": 310,
+          "text": "{login_d13}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 170,
+          "w": 310,
+          "text": "{login_d14}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 196,
+          "w": 150,
+          "text": "Claim reward",
+          "action": {
+            "type": "login_claim"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Week 3",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "{login_state}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 18,
+          "w": 310,
+          "text": "Today: {login_today}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 36,
+          "w": 310,
+          "text": "Tomorrow: {login_tomorrow}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 56,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 62,
+          "w": 310,
+          "text": "{login_d15}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 80,
+          "w": 310,
+          "text": "{login_d16}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 98,
+          "w": 310,
+          "text": "{login_d17}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 116,
+          "w": 310,
+          "text": "{login_d18}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 134,
+          "w": 310,
+          "text": "{login_d19}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 152,
+          "w": 310,
+          "text": "{login_d20}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 170,
+          "w": 310,
+          "text": "{login_d21}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 196,
+          "w": 150,
+          "text": "Claim reward",
+          "action": {
+            "type": "login_claim"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Week 4",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "{login_state}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 18,
+          "w": 310,
+          "text": "Today: {login_today}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 36,
+          "w": 310,
+          "text": "Tomorrow: {login_tomorrow}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 56,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 62,
+          "w": 310,
+          "text": "{login_d22}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 80,
+          "w": 310,
+          "text": "{login_d23}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 98,
+          "w": 310,
+          "text": "{login_d24}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 116,
+          "w": 310,
+          "text": "{login_d25}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 134,
+          "w": 310,
+          "text": "{login_d26}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 152,
+          "w": 310,
+          "text": "{login_d27}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 170,
+          "w": 310,
+          "text": "{login_d28}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 196,
+          "w": 150,
+          "text": "Claim reward",
+          "action": {
+            "type": "login_claim"
+          }
+        }
+      ]
+    }
+  ]
+}

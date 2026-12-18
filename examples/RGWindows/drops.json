@@ -1,0 +1,166 @@
+{
+  "id": "drops",
+  "title": "Loot log",
+  "x": 300,
+  "y": 120,
+  "w": 330,
+  "h": 290,
+  "close": true,
+  "hotkey": "F12",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 300,
+      "text": "Picked up: {loot_count} pcs ({loot_kinds} kinds)"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 18,
+      "w": 300,
+      "text": "NPC value: {loot_value} gold,  gold picked: {loot_gold}"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 38,
+      "w": 300,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 44,
+      "w": 150,
+      "text": "Recently picked up"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 61,
+      "w": 150,
+      "text": "{loot1}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 78,
+      "w": 150,
+      "text": "{loot2}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 95,
+      "w": 150,
+      "text": "{loot3}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 112,
+      "w": 150,
+      "text": "{loot4}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 129,
+      "w": 150,
+      "text": "{loot5}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 146,
+      "w": 150,
+      "text": "{loot6}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 163,
+      "w": 150,
+      "text": "{loot7}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 180,
+      "w": 150,
+      "text": "{loot8}"
+    },
+    {
+      "type": "label",
+      "x": 165,
+      "y": 44,
+      "w": 150,
+      "text": "Most this session"
+    },
+    {
+      "type": "label",
+      "x": 165,
+      "y": 61,
+      "w": 150,
+      "text": "{loot_top1}"
+    },
+    {
+      "type": "label",
+      "x": 165,
+      "y": 78,
+      "w": 150,
+      "text": "{loot_top2}"
+    },
+    {
+      "type": "label",
+      "x": 165,
+      "y": 95,
+      "w": 150,
+      "text": "{loot_top3}"
+    },
+    {
+      "type": "label",
+      "x": 165,
+      "y": 112,
+      "w": 150,
+      "text": "{loot_top4}"
+    },
+    {
+      "type": "label",
+      "x": 165,
+      "y": 129,
+      "w": 150,
+      "text": "{loot_top5}"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 200,
+      "w": 300,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 206,
+      "w": 300,
+      "text": "All time: {loot_total} pcs, worth {loot_total_value} gold"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 228,
+      "w": 110,
+      "text": "Clear session",
+      "action": {
+        "type": "reset",
+        "what": "loot"
+      }
+    }
+  ]
+}

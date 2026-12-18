@@ -1,0 +1,26 @@
+{
+  "_info": "Window themes: colors swaps colours from window files (old -> new), titlePrefix adds text before the title, snow = falling snow.",
+  "christmas": {
+    "titlePrefix": "* ",
+    "snow": true,
+    "colors": {
+      "#8c6f33": "#c83c3c",
+      "#e6c34a": "#f0f0f0",
+      "#3cc83c": "#2e9e4a",
+      "#3c6ee6": "#c83c3c",
+      "#c8aa3c": "#c83c3c",
+      "#3cc8a0": "#2e9e4a",
+      "#dc3232": "#f0f0f0"
+    }
+  },
+  "night": {
+    "titlePrefix": "",
+    "snow": false,
+    "colors": {
+      "#8c6f33": "#3c5a8c",
+      "#e6c34a": "#7aa0e6",
+      "#3cc83c": "#3c8ce6",
+      "#c8aa3c": "#3c5a8c"
+    }
+  }
+}

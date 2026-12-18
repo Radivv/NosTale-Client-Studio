@@ -1,0 +1,41 @@
+{
+  "id": "inspector",
+  "title": "Window inspector",
+  "x": 20,
+  "y": 460,
+  "w": 420,
+  "h": 130,
+  "close": true,
+  "hotkey": "F3",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 390,
+      "text": "Hover over any game element:"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 20,
+      "w": 390,
+      "text": "Class: {insp_class}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 38,
+      "w": 390,
+      "text": "Position: {insp_rect}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 56,
+      "w": 390,
+      "text": "Path: {insp_path}"
+    }
+  ]
+}

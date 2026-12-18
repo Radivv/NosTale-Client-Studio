@@ -1,0 +1,194 @@
+{
+  "id": "upgrade",
+  "title": "Card upgrade",
+  "x": 200,
+  "y": 140,
+  "w": 380,
+  "h": 300,
+  "close": true,
+  "hotkey": "F7",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 60,
+      "y": 6,
+      "w": 290,
+      "text": "Specialist card +5 → +6"
+    },
+    {
+      "type": "slot",
+      "x": 4,
+      "y": 0,
+      "color": "#c8aa3c",
+      "onDrop": {
+        "type": "info",
+        "text": "Card ready to upgrade: {slot}"
+      }
+    },
+    {
+      "type": "label",
+      "x": 60,
+      "y": 24,
+      "w": 290,
+      "text": "Drag the card onto the gold square"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 58,
+      "w": 160,
+      "text": "Success: 40%"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 76,
+      "w": 200,
+      "h": 10,
+      "value": "40",
+      "max": 100,
+      "color": "#3cc83c"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 92,
+      "w": 160,
+      "text": "Fail: 40%"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 110,
+      "w": 200,
+      "h": 10,
+      "value": "40",
+      "max": 100,
+      "color": "#3c6ee6"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 126,
+      "w": 160,
+      "text": "Destroy: 20%"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 144,
+      "w": 200,
+      "h": 10,
+      "value": "20",
+      "max": 100,
+      "color": "#dc3232"
+    },
+    {
+      "type": "button",
+      "x": 230,
+      "y": 66,
+      "w": 110,
+      "text": "Upgrade x1",
+      "action": [
+        {
+          "type": "random",
+          "var": "roll",
+          "min": 0,
+          "max": 99
+        },
+        {
+          "type": "if",
+          "var": "roll",
+          "below": 40,
+          "then": [
+            {
+              "type": "add",
+              "var": "ok",
+              "value": 1
+            },
+            {
+              "type": "info",
+              "text": "Success! Card +6"
+            }
+          ],
+          "else": [
+            {
+              "type": "if",
+              "var": "roll",
+              "below": 80,
+              "then": [
+                {
+                  "type": "add",
+                  "var": "fails",
+                  "value": 1
+                },
+                {
+                  "type": "info",
+                  "text": "Failed, card unchanged"
+                }
+              ],
+              "else": [
+                {
+                  "type": "add",
+                  "var": "boom",
+                  "value": 1
+                },
+                {
+                  "type": "info",
+                  "text": "Card destroyed!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "x": 230,
+      "y": 92,
+      "w": 110,
+      "text": "Reset",
+      "action": [
+        {
+          "type": "set",
+          "var": "ok",
+          "value": 0
+        },
+        {
+          "type": "set",
+          "var": "fails",
+          "value": 0
+        },
+        {
+          "type": "set",
+          "var": "boom",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 168,
+      "w": 340,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 178,
+      "w": 340,
+      "text": "Successes {var:ok}   Fails {var:fails}   Destroyed {var:boom}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 198,
+      "w": 340,
+      "text": "Simulation: nothing goes to the server."
+    }
+  ]
+}

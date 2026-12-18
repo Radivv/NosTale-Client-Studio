@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RG Client Studio</title>
+<meta name="claude:search" content="Multilingual user guide for RG Client Studio, a window and feature overlay for the NosTale 0.9.3 client on private servers. Readers pick a language and read installation steps, a keyboard map of every hotkey, the list of windows, showcase mode, server owner setup, design reasons and troubleshooting. Dark navy pages with gold game-style panels, like in-game windows; a documentation site or manual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;800&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a manual for players and server owners
+   IDEA the game's own window frames: navy panels with thin gold edges, tabs like the F10 settings
+   PICTURE a keyboard map with every mod key as a keycap labelled with its window
+   COLOUR fixed night palette: navy ground, panel blue, gold accent, red and blue bar colours from the mod
+   TYPE Exo 2 for headings + Noto Sans for text (all 6 languages incl. accents)
+   LAYOUT header band with title and language tabs; keyboard map full width; then sticky contents left, chapters right; phone stacks */
+:root{color-scheme:dark;--bg:#0e1530;--panel:#172046;--panel2:#1d2858;--ink:#e9edf7;--muted:#aab4d2;--gold:#e6c34a;--edge:#8c6f33;--red:#dc4a3c;--blue:#3c8ce6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+code{font:14px/1.4 ui-monospace,Consolas,monospace;background:#0a1026;border:1px solid #2b3768;border-radius:4px;padding:1px 5px;overflow-wrap:anywhere}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:linear-gradient(180deg,#1a2552,#0e1530);border-bottom:1px solid var(--edge)}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between}
+h1{font:800 clamp(34px,5vw,52px)/1.05 "Exo 2",sans-serif;letter-spacing:-.02em;margin:0 0 10px;color:var(--gold)}
+.lead{max-width:62ch;color:var(--ink);margin:0;font-size:17px}
+.langs{display:flex;flex-wrap:wrap;gap:6px}
+.langs button{font:600 14px "Noto Sans",sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--edge);border-radius:6px;padding:9px 13px;cursor:pointer;min-height:40px}
+.langs button[aria-pressed=true]{background:var(--gold);color:#1a1406;border-color:var(--gold)}
+.langs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.win{background:var(--panel);border:1px solid var(--edge);border-radius:8px;box-shadow:inset 0 1px 0 #2c3a7a}
+.win>h2,.win>.wt{margin:0;font:600 15px "Exo 2",sans-serif;padding:9px 14px;border-bottom:1px solid #2b3768;background:#121a3c;border-radius:8px 8px 0 0}
+.kb{margin-top:22px}
+.kb .body{padding:16px 14px 18px;display:grid;gap:16px}
+.krow h3{margin:0 0 8px;font:600 14px "Noto Sans",sans-serif;color:var(--muted)}
+.keys{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.cap{background:linear-gradient(180deg,#2a3672,#1b2552);border:1px solid #4a5aa0;border-bottom:3px solid #0a1026;border-radius:7px;padding:7px 9px 8px}
+.cap b{display:block;font:800 17px "Exo 2",sans-serif;color:var(--gold)}
+.cap span{display:block;font-size:13px;line-height:1.3;color:var(--ink);hyphens:auto;overflow-wrap:break-word}
+.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.act{display:flex;gap:10px;align-items:baseline;background:#121a3c;border:1px solid #2b3768;border-radius:7px;padding:8px 10px}
+.act b{flex:none;font:800 15px "Exo 2",sans-serif;color:var(--gold);white-space:nowrap}
+.act span{font-size:14px}
+.note{color:var(--muted);font-size:14px;margin:0}
+.main{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:960px){.main{grid-template-columns:230px minmax(0,1fr)}}
+nav.toc{align-self:start}
+@media(min-width:960px){nav.toc{position:sticky;top:16px}}
+nav.toc ol{list-style:none;margin:0;padding:8px}
+nav.toc a{display:block;padding:7px 10px;border-radius:5px;color:var(--ink);text-decoration:none;font-size:15px}
+nav.toc a:hover{background:var(--panel2);color:var(--gold)}
+@media(max-width:959px){nav.toc ol{display:flex;flex-wrap:wrap;gap:4px}nav.toc a{border:1px solid #2b3768;font-size:14px;padding:6px 10px}}
+section{scroll-margin-top:16px}
+section+section{margin-top:26px}
+section .body{padding:16px 18px}
+section h2{font:800 clamp(22px,3vw,28px)/1.15 "Exo 2",sans-serif;letter-spacing:-.01em;margin:0 0 12px;color:var(--gold)}
+section h3{font:600 17px "Exo 2",sans-serif;margin:18px 0 6px}
+section p,section li{max-width:72ch}
+section ol,section ul{padding-left:22px}
+section li+li{margin-top:5px}
+.grid2{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.cat h3{margin:0 0 8px;color:var(--gold)}
+.cat ul{list-style:none;padding:0;margin:0}
+.cat li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid #26315f;font-size:15px}
+.cat li b{font:600 14px "Exo 2",sans-serif;color:var(--gold);white-space:nowrap}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #26315f;vertical-align:top}
+th{font:600 14px "Exo 2",sans-serif;color:var(--muted)}
+td:first-child{white-space:nowrap}
+.why{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.why div{background:#121a3c;border:1px solid #2b3768;border-left:3px solid var(--gold);border-radius:6px;padding:12px 14px}
+.why b{display:block;font:600 16px "Exo 2",sans-serif;margin-bottom:4px}
+.why p{margin:0;font-size:15px}
+details{border-bottom:1px solid #26315f;padding:10px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:6px 0 0}
+footer{border-top:1px solid var(--edge);color:var(--muted);font-size:14px}
+@media(max-width:600px){table{font-size:14px}td:first-child{white-space:normal}.keys{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}.acts{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div><h1 id="title">RG Client Studio</h1><p class="lead" id="lead"></p></div>
+    <div class="langs" id="langs" role="group" aria-label="Language"></div>
+  </div>
+  <div class="win kb" id="s2"><div class="wt" id="kbt"></div><div class="body" id="kb"></div></div>
+</div></header>
+
+<div class="band"><div class="wrap main">
+  <nav class="toc win" aria-label="Contents"><ol id="toc"></ol></nav>
+  <div id="doc"></div>
+</div></div>
+
+<footer class="band"><div class="wrap" id="foot"></div></footer>
+
+<script>
+{
+const D = /*DATA*/;
+const order = ["en","pl","de","fr","es","it"];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+function pick(){
+  const q = new URLSearchParams(location.search).get("lang");
+  if (q && D[q]) return q;
+  try { const s = localStorage.getItem("rgdoc-lang"); if (s && D[s]) return s; } catch (e) {}
+  const n = (navigator.language || "en").slice(0,2).toLowerCase();
+  return D[n] ? n : "en";
+}
+function render(code){
+  const L = D[code];
+  document.documentElement.lang = code;
+  document.getElementById("title").textContent = L.title;
+  document.getElementById("lead").textContent = L.lead;
+  document.getElementById("langs").innerHTML = order.map(c => `<button type="button" data-l="${c}" aria-pressed="${c===code}">${esc(D[c].name)}</button>`).join("");
+  document.getElementById("kbt").textContent = L.kbd_title;
+  const caps = (row) => `<div class="keys">${row.map(k=>`<div class="cap"><b>${esc(k.k)}</b><span>${esc(k.t)}</span></div>`).join("")}</div>`;
+  document.getElementById("kb").innerHTML =
+    L.keys.map((row,i)=>`<div class="krow"><h3>${esc(L.k_rows[i])}</h3>${caps(row)}</div>`).join("") +
+    `<div class="krow"><h3>${esc(L.k_rows[3])}</h3><div class="acts">${L.actions.map(a=>`<div class="act"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></div>`).join("")}</div></div>` +
+    `<p class="note">${esc(L.kbd_note)}</p>`;
+  const ids = ["start","install","s2","windows","show","owner","why","faq","lic"];
+  document.getElementById("toc").innerHTML = L.nav.map((n,i)=>`<li><a href="#${ids[i]}">${esc(n)}</a></li>`).join("");
+  const sec = (id, title, body) => `<section class="win" id="${id}"><div class="body"><h2>${esc(title)}</h2>${body}</div></section>`;
+  const cats = `<p class="note">${esc(L.win_note)}</p><div class="grid2" style="margin-top:12px">${L.cats.map(c=>`<div class="cat"><h3>${esc(c.name)}</h3><ul>${c.items.map(i=>`<li><span>${esc(i.t)}</span><b>${esc(i.k||L.auto)}</b></li>`).join("")}</ul></div>`).join("")}</div>`;
+  const files = `<div class="scroll"><table><thead><tr><th>${esc(L.nav[5].split(" ")[0]==="For"?"File":"")}</th><th></th></tr></thead><tbody>${L.owner_files.map(f=>`<tr><td><code>${esc(f[0])}</code></td><td>${esc(f[1])}</td></tr>`).join("")}</tbody></table></div>`;
+  document.getElementById("doc").innerHTML =
+    sec("start", L.nav[0], L.start) +
+    sec("install", L.nav[1], L.install) +
+    sec("windows", L.windows, cats) +
+    sec("show", L.nav[4], L.show) +
+    sec("owner", L.nav[5], files + L.owner_more) +
+    sec("why", L.nav[6], `<div class="why">${L.why.map(w=>`<div><b>${esc(w[0])}</b><p>${esc(w[1])}</p></div>`).join("")}</div>`) +
+    sec("faq", L.nav[7], L.faq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")) +
+    sec("lic", L.nav[8], L.lic);
+  document.querySelectorAll("#doc thead").forEach(t => t.remove());
+  document.getElementById("foot").textContent = L.foot;
+  try { localStorage.setItem("rgdoc-lang", code); } catch (e) {}
+}
+document.getElementById("langs").addEventListener("click", e => {
+  const b = e.target.closest("button[data-l]");
+  if (b) render(b.dataset.l);
+});
+render(pick());
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+{
+  "id": "admin",
+  "title": "Admin panel",
+  "x": 260,
+  "y": 90,
+  "w": 340,
+  "h": 330,
+  "close": true,
+  "hotkey": "CTRL+F12",
+  "visible": false,
+  "requires": "admin",
+  "autoSend": {
+    "packet": "rg_srv_req",
+    "every": 30000
+  },
+  "pages": [
+    {
+      "title": "Commands",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 60,
+          "text": "Player"
+        },
+        {
+          "type": "edit",
+          "x": 70,
+          "y": 0,
+          "w": 120,
+          "var": "nick",
+          "text": ""
+        },
+        {
+          "type": "label",
+          "x": 200,
+          "y": 0,
+          "w": 40,
+          "text": "Amount"
+        },
+        {
+          "type": "edit",
+          "x": 244,
+          "y": 0,
+          "w": 60,
+          "var": "amount",
+          "text": "1"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 28,
+          "w": 60,
+          "text": "Map"
+        },
+        {
+          "type": "edit",
+          "x": 70,
+          "y": 28,
+          "w": 50,
+          "var": "map",
+          "text": "1"
+        },
+        {
+          "type": "label",
+          "x": 128,
+          "y": 28,
+          "w": 20,
+          "text": "X"
+        },
+        {
+          "type": "edit",
+          "x": 146,
+          "y": 28,
+          "w": 50,
+          "var": "px",
+          "text": "80"
+        },
+        {
+          "type": "label",
+          "x": 204,
+          "y": 28,
+          "w": 20,
+          "text": "Y"
+        },
+        {
+          "type": "edit",
+          "x": 222,
+          "y": 28,
+          "w": 50,
+          "var": "py",
+          "text": "116"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 56,
+          "w": 60,
+          "text": "Vnum"
+        },
+        {
+          "type": "edit",
+          "x": 70,
+          "y": 56,
+          "w": 80,
+          "var": "vnum",
+          "text": "1012"
+        },
+        {
+          "type": "label",
+          "x": 160,
+          "y": 56,
+          "w": 150,
+          "text": "{item_name@vnum}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 84,
+          "w": 60,
+          "text": "Text"
+        },
+        {
+          "type": "edit",
+          "x": 70,
+          "y": 84,
+          "w": 240,
+          "var": "text",
+          "text": ""
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 112,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 120,
+          "w": 150,
+          "text": "Teleport (map x y)",
+          "action": {
+            "type": "send",
+            "packet": "$Teleport {var:map} {var:px} {var:py}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 120,
+          "w": 150,
+          "text": "Summon player",
+          "action": {
+            "type": "send",
+            "packet": "$Summon {var:nick}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 146,
+          "w": 150,
+          "text": "Give item",
+          "action": {
+            "type": "send",
+            "packet": "$CreateItem {var:vnum} {var:amount}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 146,
+          "w": 150,
+          "text": "Kick player",
+          "action": {
+            "type": "send",
+            "packet": "$Kick {var:nick}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 172,
+          "w": 150,
+          "text": "Announcement",
+          "action": {
+            "type": "send",
+            "packet": "$Shout {var:text}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 172,
+          "w": 150,
+          "text": "News window",
+          "action": {
+            "type": "send",
+            "packet": "rg_admin_news {var:text}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 198,
+          "w": 150,
+          "text": "Invisibility",
+          "action": {
+            "type": "send",
+            "packet": "$Invisible"
+          }
+        },
+        {
+          "type": "button",
+          "x": 160,
+          "y": 198,
+          "w": 150,
+          "text": "Speed 40",
+          "action": {
+            "type": "send",
+            "packet": "$Speed 40"
+          }
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 226,
+          "w": 310,
+          "text": "Commands are from OpenNos – adjust them to your emulator."
+        }
+      ]
+    },
+    {
+      "title": "Server",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Players online: {srv_online}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 18,
+          "w": 310,
+          "text": "Server uptime: {srv_uptime}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 38,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 44,
+          "w": 310,
+          "text": "Busiest maps:"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 62,
+          "w": 310,
+          "text": "{srv_map1}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 79,
+          "w": 310,
+          "text": "{srv_map2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 96,
+          "w": 310,
+          "text": "{srv_map3}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 113,
+          "w": 310,
+          "text": "{srv_map4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 130,
+          "w": 310,
+          "text": "{srv_map5}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 147,
+          "w": 310,
+          "text": "{srv_map6}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 164,
+          "w": 310,
+          "text": "{srv_map7}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 181,
+          "w": 310,
+          "text": "{srv_map8}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 198,
+          "w": 310,
+          "text": "{srv_map9}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 215,
+          "w": 310,
+          "text": "{srv_map10}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 236,
+          "w": 120,
+          "text": "Refresh",
+          "action": {
+            "type": "send",
+            "packet": "rg_srv_req"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Test",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Fake server data:"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 22,
+          "w": 300,
+          "text": "Fill statistics",
+          "action": [
+            {
+              "type": "recv",
+              "packet": "rg_srv_online 137"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_srv_uptime 93784"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_srv_clear"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_srv_map 1 52 NosVille"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_srv_map 145 31 Raid map"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_srv_map 2 18 NosVille Meadows"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

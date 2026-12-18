@@ -1,0 +1,64 @@
+{
+  "id": "item_tooltip",
+  "title": "Description",
+  "anchor": "mouse",
+  "x": 24,
+  "y": 24,
+  "w": 290,
+  "h": 150,
+  "close": false,
+  "autoVisible": "{hover_has}",
+  "remember": false,
+  "widgets": [
+    {
+      "type": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 266,
+      "h": 3,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 8,
+      "w": 260,
+      "text": "{hover_title}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 28,
+      "w": 260,
+      "text": "{hover_line1}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 44,
+      "w": 260,
+      "text": "{hover_line2}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 60,
+      "w": 260,
+      "text": "{hover_line3}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 76,
+      "w": 260,
+      "text": "{hover_line4}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 92,
+      "w": 260,
+      "text": "In backpack: {hover_count} pcs"
+    }
+  ]
+}

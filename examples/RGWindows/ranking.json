@@ -1,0 +1,365 @@
+{
+  "id": "ranking",
+  "title": "Server ranking",
+  "x": 300,
+  "y": 100,
+  "w": 340,
+  "h": 320,
+  "close": true,
+  "hotkey": "NUM7",
+  "visible": false,
+  "autoSend": {
+    "packet": "rg_rank_req all",
+    "every": 60000
+  },
+  "pages": [
+    {
+      "title": "Bosses",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "{rank_bosses_title}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 18,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 24,
+          "w": 310,
+          "text": "{rank_bosses_1}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 42,
+          "w": 310,
+          "text": "{rank_bosses_2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 60,
+          "w": 310,
+          "text": "{rank_bosses_3}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 78,
+          "w": 310,
+          "text": "{rank_bosses_4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 96,
+          "w": 310,
+          "text": "{rank_bosses_5}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 114,
+          "w": 310,
+          "text": "{rank_bosses_6}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 132,
+          "w": 310,
+          "text": "{rank_bosses_7}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 150,
+          "w": 310,
+          "text": "{rank_bosses_8}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 168,
+          "w": 310,
+          "text": "{rank_bosses_9}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 186,
+          "w": 310,
+          "text": "{rank_bosses_10}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 212,
+          "w": 120,
+          "text": "Refresh",
+          "action": {
+            "type": "send",
+            "packet": "rg_rank_req bosses"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Raids",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "{rank_raids_title}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 18,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 24,
+          "w": 310,
+          "text": "{rank_raids_1}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 42,
+          "w": 310,
+          "text": "{rank_raids_2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 60,
+          "w": 310,
+          "text": "{rank_raids_3}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 78,
+          "w": 310,
+          "text": "{rank_raids_4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 96,
+          "w": 310,
+          "text": "{rank_raids_5}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 114,
+          "w": 310,
+          "text": "{rank_raids_6}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 132,
+          "w": 310,
+          "text": "{rank_raids_7}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 150,
+          "w": 310,
+          "text": "{rank_raids_8}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 168,
+          "w": 310,
+          "text": "{rank_raids_9}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 186,
+          "w": 310,
+          "text": "{rank_raids_10}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 212,
+          "w": 120,
+          "text": "Refresh",
+          "action": {
+            "type": "send",
+            "packet": "rg_rank_req raids"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Achievements",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "{rank_achievements_title}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 18,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 24,
+          "w": 310,
+          "text": "{rank_achievements_1}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 42,
+          "w": 310,
+          "text": "{rank_achievements_2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 60,
+          "w": 310,
+          "text": "{rank_achievements_3}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 78,
+          "w": 310,
+          "text": "{rank_achievements_4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 96,
+          "w": 310,
+          "text": "{rank_achievements_5}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 114,
+          "w": 310,
+          "text": "{rank_achievements_6}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 132,
+          "w": 310,
+          "text": "{rank_achievements_7}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 150,
+          "w": 310,
+          "text": "{rank_achievements_8}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 168,
+          "w": 310,
+          "text": "{rank_achievements_9}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 186,
+          "w": 310,
+          "text": "{rank_achievements_10}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 212,
+          "w": 120,
+          "text": "Refresh",
+          "action": {
+            "type": "send",
+            "packet": "rg_rank_req achievements"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Test",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Fake list from server:"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 22,
+          "w": 300,
+          "text": "Fill boss ranking",
+          "action": [
+            {
+              "type": "recv",
+              "packet": "rg_rank_title bosses Most bosses defeated"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_rank_clear bosses"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_rank bosses 1 Radiv 1 204"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_rank bosses 2 Kolega 987"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_rank bosses 3 NosGracz 650"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_rank bosses 4 Lisek 402"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_info": "Login rewards day by day (cycle = 7 or 28). The server can send its own: rg_login and rg_login_item.",
+  "cycle": 7,
+  "rewards": [
+    "5,000 gold",
+    "3 Roasted Chickens",
+    "10,000 gold",
+    "Angel's Feather",
+    "20,000 gold",
+    "5 Seeds of Power",
+    "Raid Box"
+  ]
+}

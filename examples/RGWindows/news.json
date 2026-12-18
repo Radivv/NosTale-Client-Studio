@@ -1,0 +1,44 @@
+{
+  "id": "news",
+  "title": "Server message",
+  "anchor": "top",
+  "x": 0,
+  "y": 110,
+  "w": 460,
+  "h": 110,
+  "close": true,
+  "visible": false,
+  "showOn": "news",
+  "hideAfter": 12000,
+  "widgets": [
+    {
+      "type": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 440,
+      "h": 3,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 10,
+      "w": 430,
+      "text": "{news1}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 32,
+      "w": 430,
+      "text": "{news2}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 50,
+      "w": 430,
+      "text": "{news3}"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "quests",
+  "title": "Quest helper",
+  "x": 640,
+  "y": 120,
+  "w": 330,
+  "h": 250,
+  "close": true,
+  "hotkey": "NUM1",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 300,
+      "text": "Active quests: {quest_count}"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 20,
+      "w": 300,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 26,
+      "w": 300,
+      "text": "{quest1_name}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 43,
+      "w": 230,
+      "h": 8,
+      "value": "{quest1_bar}",
+      "max": 100,
+      "color": "#c8aa3c"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 38,
+      "w": 70,
+      "text": "{quest1_prog}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 60,
+      "w": 300,
+      "text": "{quest2_name}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 77,
+      "w": 230,
+      "h": 8,
+      "value": "{quest2_bar}",
+      "max": 100,
+      "color": "#c8aa3c"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 72,
+      "w": 70,
+      "text": "{quest2_prog}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 94,
+      "w": 300,
+      "text": "{quest3_name}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 111,
+      "w": 230,
+      "h": 8,
+      "value": "{quest3_bar}",
+      "max": 100,
+      "color": "#c8aa3c"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 106,
+      "w": 70,
+      "text": "{quest3_prog}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 128,
+      "w": 300,
+      "text": "{quest4_name}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 145,
+      "w": 230,
+      "h": 8,
+      "value": "{quest4_bar}",
+      "max": 100,
+      "color": "#c8aa3c"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 140,
+      "w": 70,
+      "text": "{quest4_prog}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 162,
+      "w": 300,
+      "text": "{quest5_name}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 179,
+      "w": 230,
+      "h": 8,
+      "value": "{quest5_bar}",
+      "max": 100,
+      "color": "#c8aa3c"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 174,
+      "w": 70,
+      "text": "{quest5_prog}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 196,
+      "w": 300,
+      "text": "{quest6_name}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 213,
+      "w": 230,
+      "h": 8,
+      "value": "{quest6_bar}",
+      "max": 100,
+      "color": "#c8aa3c"
+    },
+    {
+      "type": "label",
+      "x": 240,
+      "y": 208,
+      "w": 70,
+      "text": "{quest6_prog}"
+    }
+  ]
+}

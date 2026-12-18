@@ -1,0 +1,9 @@
+build/
+dist/
+out/
+.vs/
+*.user
+*.log
+
+# names from the game files (Gameforge content) - generated locally with tools/data/make_rgdata.py; never commit them
+RGData/*.txt

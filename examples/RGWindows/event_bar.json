@@ -1,0 +1,30 @@
+{
+  "id": "event_bar",
+  "title": "Event",
+  "anchor": "top",
+  "x": 0,
+  "y": 6,
+  "w": 380,
+  "h": 90,
+  "close": false,
+  "autoVisible": "{event_visible}",
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 350,
+      "text": "{event_line}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 20,
+      "w": 350,
+      "h": 8,
+      "value": "{event_bar}",
+      "max": 100,
+      "color": "#e6c34a"
+    }
+  ]
+}

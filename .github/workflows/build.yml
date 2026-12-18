@@ -1,0 +1,66 @@
+name: Build
+
+on:
+  push:
+    branches-ignore: ['*-builds']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build (Win32 Release)
+        run: |
+          set -o pipefail
+          cmake -S . -B build -A Win32 2>&1 | tee cfg.log
+          cmake --build build --config Release 2>&1 | tee build.log
+
+      - name: Package
+        if: always()
+        run: |
+          mkdir -p dist
+          cp build/Release/EWSF.EWS dist/ 2>/dev/null || true
+          cp config/RGMod.ini dist/
+          mkdir -p dist/RGWindows && cp examples/RGWindows/*.json dist/RGWindows/
+          mkdir -p dist/RGData && cp examples/RGData/* dist/RGData/
+          mkdir -p dist/RGLang && cp examples/RGLang/* dist/RGLang/
+          cp cfg.log build.log dist/ 2>/dev/null || true
+          echo "run=${{ github.run_number }} sha=${{ github.sha }} status=${{ job.status }}" > dist/BUILD.txt
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: RGClientStudio-${{ github.run_number }}
+          path: dist/
+
+      # Copy of the build to the <branch>-builds branch (easy download without signing in to Actions).
+      - name: Publish to <branch>-builds
+        if: always() && github.event_name == 'push' && github.ref_type == 'branch'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q && git checkout -q -b "${GITHUB_REF_NAME}-builds" && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "build ${{ github.run_number }}"
+          git push -fq "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" "${GITHUB_REF_NAME}-builds"
+
+      - name: Release (tag v*)
+        if: github.ref_type == 'tag'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/EWSF.EWS
+            dist/RGMod.ini
+            dist/RGWindows/*.json
+            dist/RGData/*
+            dist/RGLang/*

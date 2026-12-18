@@ -1,0 +1,258 @@
+{
+  "id": "sp_perfection",
+  "title": "SP card perfection",
+  "x": 260,
+  "y": 80,
+  "w": 420,
+  "h": 330,
+  "close": true,
+  "hotkey": "SHIFT+F7",
+  "visible": false,
+  "pages": [
+    {
+      "title": "Card",
+      "widgets": [
+        {
+          "type": "slot",
+          "x": 4,
+          "y": 0,
+          "var": "sp",
+          "onDrop": {
+            "type": "send",
+            "packet": "rg_spp_req {inv_slot@sp}"
+          }
+        },
+        {
+          "type": "label",
+          "x": 60,
+          "y": 0,
+          "w": 320,
+          "text": "{item_name@sp}"
+        },
+        {
+          "type": "label",
+          "x": 60,
+          "y": 18,
+          "w": 320,
+          "text": "Perfection: {spp_level}"
+        },
+        {
+          "type": "progress",
+          "x": 60,
+          "y": 38,
+          "w": 310,
+          "h": 10,
+          "value": "{spp_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 60,
+          "w": 380,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 68,
+          "w": 120,
+          "text": "Attack"
+        },
+        {
+          "type": "progress",
+          "x": 110,
+          "y": 72,
+          "w": 200,
+          "h": 8,
+          "value": "{spp_atk_bar}",
+          "max": 100,
+          "color": "#dc3c3c"
+        },
+        {
+          "type": "label",
+          "x": 320,
+          "y": 68,
+          "w": 60,
+          "text": "{spp_atk}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 88,
+          "w": 120,
+          "text": "Defence"
+        },
+        {
+          "type": "progress",
+          "x": 110,
+          "y": 92,
+          "w": 200,
+          "h": 8,
+          "value": "{spp_def_bar}",
+          "max": 100,
+          "color": "#3c8ce6"
+        },
+        {
+          "type": "label",
+          "x": 320,
+          "y": 88,
+          "w": 60,
+          "text": "{spp_def}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 108,
+          "w": 120,
+          "text": "Element"
+        },
+        {
+          "type": "progress",
+          "x": 110,
+          "y": 112,
+          "w": 200,
+          "h": 8,
+          "value": "{spp_elem_bar}",
+          "max": 100,
+          "color": "#a03cdc"
+        },
+        {
+          "type": "label",
+          "x": 320,
+          "y": 108,
+          "w": 60,
+          "text": "{spp_elem}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 128,
+          "w": 120,
+          "text": "HP and MP"
+        },
+        {
+          "type": "progress",
+          "x": 110,
+          "y": 132,
+          "w": 200,
+          "h": 8,
+          "value": "{spp_hp_bar}",
+          "max": 100,
+          "color": "#3cc83c"
+        },
+        {
+          "type": "label",
+          "x": 320,
+          "y": 128,
+          "w": 60,
+          "text": "{spp_hp}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 152,
+          "w": 380,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 160,
+          "w": 190,
+          "text": "Chance: {spp_chance}"
+        },
+        {
+          "type": "label",
+          "x": 200,
+          "y": 160,
+          "w": 180,
+          "text": "Stones: {spp_stones}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 184,
+          "w": 186,
+          "text": "Perfect",
+          "action": {
+            "type": "send",
+            "packet": "rg_spp_go {inv_slot@sp}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 196,
+          "y": 184,
+          "w": 186,
+          "text": "Refresh",
+          "action": {
+            "type": "send",
+            "packet": "rg_spp_req {inv_slot@sp}"
+          }
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 214,
+          "w": 380,
+          "text": "{spp_last}"
+        }
+      ]
+    },
+    {
+      "title": "Test",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 380,
+          "text": "Fake server replies:"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 22,
+          "w": 370,
+          "text": "Card: perfection 34/100",
+          "action": {
+            "type": "recv",
+            "packet": "rg_spp 2 34 100 62 3 18 9 4 3"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 48,
+          "w": 370,
+          "text": "Successful perfection",
+          "action": [
+            {
+              "type": "recv",
+              "packet": "rg_spp_result ok Attack +2"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_spp 2 35 100 61 3 20 9 4 3"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 370,
+          "text": "Failed perfection",
+          "action": {
+            "type": "recv",
+            "packet": "rg_spp_result fail The stone was lost"
+          }
+        }
+      ]
+    }
+  ]
+}

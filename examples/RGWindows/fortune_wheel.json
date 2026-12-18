@@ -1,0 +1,180 @@
+{
+  "id": "fortune_wheel",
+  "title": "Wheel of fortune",
+  "x": 300,
+  "y": 100,
+  "w": 410,
+  "h": 280,
+  "close": true,
+  "hotkey": "SHIFT+F9",
+  "visible": false,
+  "pages": [
+    {
+      "title": "Wheel",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 380,
+          "text": "{wheel_state}"
+        },
+        {
+          "type": "progress",
+          "x": 4,
+          "y": 20,
+          "w": 370,
+          "h": 6,
+          "value": "{wheel_spin}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 34,
+          "w": 370,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 42,
+          "w": 186,
+          "text": "{wheel_o1}"
+        },
+        {
+          "type": "label",
+          "x": 194,
+          "y": 42,
+          "w": 186,
+          "text": "{wheel_o2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 66,
+          "w": 186,
+          "text": "{wheel_o3}"
+        },
+        {
+          "type": "label",
+          "x": 194,
+          "y": 66,
+          "w": 186,
+          "text": "{wheel_o4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 90,
+          "w": 186,
+          "text": "{wheel_o5}"
+        },
+        {
+          "type": "label",
+          "x": 194,
+          "y": 90,
+          "w": 186,
+          "text": "{wheel_o6}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 114,
+          "w": 186,
+          "text": "{wheel_o7}"
+        },
+        {
+          "type": "label",
+          "x": 194,
+          "y": 114,
+          "w": 186,
+          "text": "{wheel_o8}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 142,
+          "w": 370,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 150,
+          "w": 180,
+          "text": "Spin!",
+          "action": {
+            "type": "wheel_spin"
+          }
+        },
+        {
+          "type": "label",
+          "x": 194,
+          "y": 154,
+          "w": 190,
+          "text": "Once a day, the server gives the reward."
+        }
+      ]
+    },
+    {
+      "title": "Test",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 380,
+          "text": "Fake server replies:"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 22,
+          "w": 370,
+          "text": "Wheel fields from server",
+          "action": {
+            "type": "recv",
+            "packet": "rg_wheel_items 10,000 gold|50,000 gold|Angel's Feather|5 x Seed of Power|Raid Box|100,000 gold|Wings for 7 days|JACKPOT 1,000,000"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 48,
+          "w": 370,
+          "text": "Result: Angel's Feather",
+          "action": {
+            "type": "recv",
+            "packet": "rg_wheel_result 3 You won an Angel's Feather!"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 370,
+          "text": "Result: JACKPOT",
+          "action": {
+            "type": "recv",
+            "packet": "rg_wheel_result 8 JACKPOT! 1,000,000 gold"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 100,
+          "w": 370,
+          "text": "Already spun (next in 5 h)",
+          "action": {
+            "type": "recv",
+            "packet": "rg_wheel_state 1 18000"
+          }
+        }
+      ]
+    }
+  ]
+}

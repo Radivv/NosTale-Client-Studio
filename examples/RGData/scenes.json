@@ -1,0 +1,186 @@
+{
+  "_info": "Screenshot scenes: windows = window -> [x, y] as a fraction of the screen (0..1, top-left corner of the window). values = data for this scene only (e.g. hiding toasts). theme = theme while the scene is on.",
+  "combat": {
+    "title": "Combat and raid",
+    "windows": {
+      "stats": [
+        0.01,
+        0.1
+      ],
+      "raid_report": [
+        0.62,
+        0.1
+      ],
+      "party": [
+        0.01,
+        0.62
+      ]
+    },
+    "values": {
+      "toast_any": "1",
+      "event_visible": "1",
+      "buff_count": "0"
+    },
+    "show": [
+      "boss_alert"
+    ]
+  },
+  "looks": {
+    "title": "Character looks",
+    "windows": {
+      "fitting_room": [
+        0.02,
+        0.12
+      ],
+      "wardrobe": [
+        0.55,
+        0.12
+      ],
+      "encyclopedia": [
+        0.55,
+        0.52
+      ]
+    },
+    "values": {
+      "toast_any": "0",
+      "event_visible": "0",
+      "buff_count": "0",
+      "party_has": "0"
+    }
+  },
+  "server": {
+    "title": "Server life",
+    "windows": {
+      "ranking": [
+        0.01,
+        0.14
+      ],
+      "poll": [
+        0.36,
+        0.14
+      ],
+      "achievements": [
+        0.7,
+        0.1
+      ],
+      "fortune_wheel": [
+        0.36,
+        0.58
+      ]
+    },
+    "values": {
+      "toast_any": "1",
+      "event_visible": "1",
+      "buff_count": "0",
+      "party_has": "0"
+    },
+    "show": [
+      "news"
+    ]
+  },
+  "progress": {
+    "title": "Upgrading",
+    "windows": {
+      "upgrade_manager": [
+        0.01,
+        0.08
+      ],
+      "sp_perfection": [
+        0.36,
+        0.08
+      ],
+      "betting": [
+        0.36,
+        0.55
+      ],
+      "calculator": [
+        0.72,
+        0.08
+      ]
+    },
+    "values": {
+      "toast_any": "0",
+      "event_visible": "0",
+      "buff_count": "0",
+      "item_name": "Warrior Specialist Card",
+      "party_has": "0"
+    }
+  },
+  "character": {
+    "title": "Character and loot",
+    "windows": {
+      "drops": [
+        0.01,
+        0.1
+      ],
+      "bestiary": [
+        0.36,
+        0.1
+      ],
+      "quests": [
+        0.7,
+        0.1
+      ],
+      "daily": [
+        0.7,
+        0.48
+      ],
+      "item_bar": [
+        0.3,
+        0.74
+      ]
+    },
+    "values": {
+      "toast_any": "0",
+      "event_visible": "0",
+      "buff_count": "0",
+      "party_has": "0"
+    }
+  },
+  "admin": {
+    "title": "Admin panel",
+    "windows": {
+      "admin": [
+        0.05,
+        0.1
+      ],
+      "settings": [
+        0.55,
+        0.1
+      ]
+    },
+    "values": {
+      "toast_any": "0",
+      "event_visible": "0",
+      "buff_count": "0",
+      "party_has": "0"
+    }
+  },
+  "christmas": {
+    "title": "Christmas",
+    "theme": "christmas",
+    "windows": {
+      "achievements": [
+        0.04,
+        0.12
+      ],
+      "login_calendar": [
+        0.55,
+        0.12
+      ],
+      "daily": [
+        0.55,
+        0.55
+      ]
+    },
+    "values": {
+      "toast_any": "1",
+      "event_visible": "1",
+      "buff_count": "0",
+      "event_line": "Christmas Santa Invasion  –  starts in 4:59",
+      "toast1": "Achievement: Chicken slayer",
+      "toast2": "Rare drop: Angel's Feather x1",
+      "party_has": "0"
+    }
+  }
+}

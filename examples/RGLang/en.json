@@ -1,0 +1,14 @@
+{
+ "name": "English",
+ "strings": {},
+ "tips": [
+  "Ctrl+1…8 uses the items on your item bar (Num 5).",
+  "Alt+1…6 casts the skills set in the Num 4 window.",
+  "F10 opens the settings: language, windows and tests.",
+  "The bestiary (Num 2) counts every monster you defeat.",
+  "The event bar at the top appears 30 minutes before the start.",
+  "The upgrade calculator (Num 9) shows the average cost of +10.",
+  "Every character remembers its own windows and keys.",
+  "Daily tasks (Num 6) reset at midnight."
+ ]
+}

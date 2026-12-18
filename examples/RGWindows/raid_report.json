@@ -1,0 +1,274 @@
+{
+  "id": "raid_report",
+  "title": "Raid report",
+  "x": 260,
+  "y": 120,
+  "w": 500,
+  "h": 330,
+  "close": true,
+  "hotkey": "F4",
+  "visible": false,
+  "showOn": "raid_end",
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 150,
+      "text": "Clear time"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 18,
+      "w": 150,
+      "text": "{raid_time}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 36,
+      "w": 200,
+      "text": "{raid_record}"
+    },
+    {
+      "type": "label",
+      "x": 170,
+      "y": 0,
+      "w": 150,
+      "text": "Your record"
+    },
+    {
+      "type": "label",
+      "x": 170,
+      "y": 18,
+      "w": 150,
+      "text": "{raid_best}"
+    },
+    {
+      "type": "label",
+      "x": 330,
+      "y": 0,
+      "w": 150,
+      "text": "Boss HP"
+    },
+    {
+      "type": "progress",
+      "x": 330,
+      "y": 20,
+      "w": 140,
+      "h": 10,
+      "value": "{boss_pct}",
+      "max": 100,
+      "color": "#dc3232"
+    },
+    {
+      "type": "label",
+      "x": 330,
+      "y": 34,
+      "w": 150,
+      "text": "{boss_hp} / {boss_maxhp}"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 60,
+      "w": 466,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 68,
+      "w": 150,
+      "text": "#1 {top1_name}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 86,
+      "w": 150,
+      "text": "{top1_dmg}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 104,
+      "w": 140,
+      "h": 8,
+      "value": "{top1_bar}",
+      "max": 100,
+      "color": "#3cc83c"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 116,
+      "w": 150,
+      "text": "{top1_pct}% of team"
+    },
+    {
+      "type": "label",
+      "x": 160,
+      "y": 68,
+      "w": 150,
+      "text": "#2 {top2_name}"
+    },
+    {
+      "type": "label",
+      "x": 160,
+      "y": 86,
+      "w": 150,
+      "text": "{top2_dmg}"
+    },
+    {
+      "type": "progress",
+      "x": 160,
+      "y": 104,
+      "w": 140,
+      "h": 8,
+      "value": "{top2_bar}",
+      "max": 100,
+      "color": "#e6b43c"
+    },
+    {
+      "type": "label",
+      "x": 160,
+      "y": 116,
+      "w": 150,
+      "text": "{top2_pct}% of team"
+    },
+    {
+      "type": "label",
+      "x": 316,
+      "y": 68,
+      "w": 150,
+      "text": "#3 {top3_name}"
+    },
+    {
+      "type": "label",
+      "x": 316,
+      "y": 86,
+      "w": 150,
+      "text": "{top3_dmg}"
+    },
+    {
+      "type": "progress",
+      "x": 316,
+      "y": 104,
+      "w": 140,
+      "h": 8,
+      "value": "{top3_bar}",
+      "max": 100,
+      "color": "#e6783c"
+    },
+    {
+      "type": "label",
+      "x": 316,
+      "y": 116,
+      "w": 150,
+      "text": "{top3_pct}% of team"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 140,
+      "w": 466,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 148,
+      "w": 230,
+      "text": "Strongest hit: {raid_maxhit}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 166,
+      "w": 230,
+      "text": "by: {raid_maxhit_name}"
+    },
+    {
+      "type": "label",
+      "x": 250,
+      "y": 148,
+      "w": 220,
+      "text": "Monsters killed: {raid_kills}"
+    },
+    {
+      "type": "label",
+      "x": 250,
+      "y": 166,
+      "w": 220,
+      "text": "Team damage: {raid_total}"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 190,
+      "w": 466,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 198,
+      "w": 230,
+      "text": "Your result: {my_rank}, {my_dmg}"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 216,
+      "w": 230,
+      "h": 8,
+      "value": "{my_bar}",
+      "max": 100,
+      "color": "#3cc83c"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 228,
+      "w": 230,
+      "text": "{my_pct}% of team damage"
+    },
+    {
+      "type": "label",
+      "x": 250,
+      "y": 198,
+      "w": 220,
+      "text": "Raid monsters: {raid_mobs}"
+    },
+    {
+      "type": "label",
+      "x": 250,
+      "y": 216,
+      "w": 220,
+      "text": "Levers: {raid_levers}"
+    },
+    {
+      "type": "label",
+      "x": 250,
+      "y": 234,
+      "w": 220,
+      "text": "Lives: {raid_lives}"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 256,
+      "w": 110,
+      "text": "Reset",
+      "action": {
+        "type": "reset",
+        "what": "raid"
+      }
+    }
+  ]
+}

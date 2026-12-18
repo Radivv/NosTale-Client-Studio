@@ -1,0 +1,123 @@
+{
+  "id": "encyclopedia",
+  "title": "Monster encyclopedia",
+  "x": 280,
+  "y": 80,
+  "w": 390,
+  "h": 300,
+  "close": true,
+  "hotkey": "SHIFT+F1",
+  "visible": false,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 350,
+      "text": "Monsters in game: {mon_total}. Type a name to search:"
+    },
+    {
+      "type": "dropdown",
+      "x": 4,
+      "y": 20,
+      "w": 350,
+      "var": "m",
+      "source": "monsters",
+      "text": "Choose a monster…",
+      "filter": true,
+      "rows": 12
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 48,
+      "w": 350,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 54,
+      "w": 350,
+      "text": "{mon_name@m}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 72,
+      "w": 170,
+      "text": "Level: {mon_level@m}"
+    },
+    {
+      "type": "label",
+      "x": 180,
+      "y": 72,
+      "w": 170,
+      "text": "Defeated by you: {mon_kills@m}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 92,
+      "w": 350,
+      "text": "Drops (from game files, chance and amount):"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 110,
+      "w": 350,
+      "text": "{mon_drop1@m}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 127,
+      "w": 350,
+      "text": "{mon_drop2@m}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 144,
+      "w": 350,
+      "text": "{mon_drop3@m}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 161,
+      "w": 350,
+      "text": "{mon_drop4@m}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 178,
+      "w": 350,
+      "text": "{mon_drop5@m}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 195,
+      "w": 350,
+      "text": "{mon_drop6@m}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 212,
+      "w": 350,
+      "text": "{mon_drop7@m}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 229,
+      "w": 350,
+      "text": "{mon_drop8@m}"
+    }
+  ]
+}

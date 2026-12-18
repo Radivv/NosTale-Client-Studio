@@ -1,0 +1,509 @@
+{
+  "id": "achievements",
+  "title": "Achievements",
+  "x": 300,
+  "y": 100,
+  "w": 330,
+  "h": 380,
+  "close": true,
+  "hotkey": "NUM3",
+  "visible": false,
+  "pages": [
+    {
+      "title": "1-10",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 300,
+          "text": "Earned: {ach_done} of {ach_total} ({ach_pct}%)"
+        },
+        {
+          "type": "progress",
+          "x": 4,
+          "y": 18,
+          "w": 290,
+          "h": 6,
+          "value": "{ach_pct}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 30,
+          "w": 290,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 36,
+          "w": 215,
+          "text": "{ach1}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 40,
+          "w": 72,
+          "h": 8,
+          "value": "{ach1_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 60,
+          "w": 215,
+          "text": "{ach2}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 64,
+          "w": 72,
+          "h": 8,
+          "value": "{ach2_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 84,
+          "w": 215,
+          "text": "{ach3}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 88,
+          "w": 72,
+          "h": 8,
+          "value": "{ach3_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 108,
+          "w": 215,
+          "text": "{ach4}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 112,
+          "w": 72,
+          "h": 8,
+          "value": "{ach4_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 132,
+          "w": 215,
+          "text": "{ach5}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 136,
+          "w": 72,
+          "h": 8,
+          "value": "{ach5_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 156,
+          "w": 215,
+          "text": "{ach6}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 160,
+          "w": 72,
+          "h": 8,
+          "value": "{ach6_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 180,
+          "w": 215,
+          "text": "{ach7}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 184,
+          "w": 72,
+          "h": 8,
+          "value": "{ach7_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 204,
+          "w": 215,
+          "text": "{ach8}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 208,
+          "w": 72,
+          "h": 8,
+          "value": "{ach8_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 228,
+          "w": 215,
+          "text": "{ach9}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 232,
+          "w": 72,
+          "h": 8,
+          "value": "{ach9_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 252,
+          "w": 215,
+          "text": "{ach10}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 256,
+          "w": 72,
+          "h": 8,
+          "value": "{ach10_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        }
+      ]
+    },
+    {
+      "title": "11-20",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 300,
+          "text": "Earned: {ach_done} of {ach_total} ({ach_pct}%)"
+        },
+        {
+          "type": "progress",
+          "x": 4,
+          "y": 18,
+          "w": 290,
+          "h": 6,
+          "value": "{ach_pct}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 30,
+          "w": 290,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 36,
+          "w": 215,
+          "text": "{ach11}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 40,
+          "w": 72,
+          "h": 8,
+          "value": "{ach11_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 60,
+          "w": 215,
+          "text": "{ach12}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 64,
+          "w": 72,
+          "h": 8,
+          "value": "{ach12_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 84,
+          "w": 215,
+          "text": "{ach13}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 88,
+          "w": 72,
+          "h": 8,
+          "value": "{ach13_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 108,
+          "w": 215,
+          "text": "{ach14}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 112,
+          "w": 72,
+          "h": 8,
+          "value": "{ach14_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 132,
+          "w": 215,
+          "text": "{ach15}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 136,
+          "w": 72,
+          "h": 8,
+          "value": "{ach15_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 156,
+          "w": 215,
+          "text": "{ach16}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 160,
+          "w": 72,
+          "h": 8,
+          "value": "{ach16_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 180,
+          "w": 215,
+          "text": "{ach17}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 184,
+          "w": 72,
+          "h": 8,
+          "value": "{ach17_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 204,
+          "w": 215,
+          "text": "{ach18}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 208,
+          "w": 72,
+          "h": 8,
+          "value": "{ach18_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 228,
+          "w": 215,
+          "text": "{ach19}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 232,
+          "w": 72,
+          "h": 8,
+          "value": "{ach19_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 252,
+          "w": 215,
+          "text": "{ach20}"
+        },
+        {
+          "type": "progress",
+          "x": 222,
+          "y": 256,
+          "w": 72,
+          "h": 8,
+          "value": "{ach20_bar}",
+          "max": 100,
+          "color": "#e6c34a"
+        }
+      ]
+    },
+    {
+      "title": "Server",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Fake server packets (no server needed):"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 22,
+          "w": 300,
+          "text": "1. Server adds an achievement",
+          "action": {
+            "type": "recv",
+            "packet": "rg_ach_def test_srv 5 Test Slayer|Sent by the server|100,000 gold"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 48,
+          "w": 300,
+          "text": "2. Server sets progress 3/5",
+          "action": {
+            "type": "recv",
+            "packet": "rg_ach test_srv 3"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 300,
+          "text": "3. Server unlocks",
+          "action": {
+            "type": "recv",
+            "packet": "rg_ach_done test_srv"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 100,
+          "w": 300,
+          "text": "4. Server clears its list",
+          "action": {
+            "type": "recv",
+            "packet": "rg_ach_clear"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 130,
+          "w": 310,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 138,
+          "w": 300,
+          "text": "Ask the server for the list (rg_ach_req)",
+          "action": {
+            "type": "send",
+            "packet": "rg_ach_req"
+          }
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 166,
+          "w": 310,
+          "text": "Latest: {ach_last_name}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 184,
+          "w": 310,
+          "text": "{ach_last_desc}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 202,
+          "w": 310,
+          "text": "{ach_last_reward}"
+        }
+      ]
+    }
+  ]
+}

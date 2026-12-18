@@ -1,0 +1,457 @@
+{
+  "id": "fitting_room",
+  "title": "Fitting room",
+  "x": 280,
+  "y": 90,
+  "w": 470,
+  "h": 290,
+  "close": true,
+  "hotkey": "SHIFT+F2",
+  "visible": false,
+  "pages": [
+    {
+      "title": "Wings",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 420,
+          "text": "Choose from the list (type to search):"
+        },
+        {
+          "type": "dropdown",
+          "x": 4,
+          "y": 20,
+          "w": 420,
+          "var": "sel_wings",
+          "source": "wings",
+          "text": "Choose…",
+          "filter": true,
+          "rows": 10
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 50,
+          "w": 420,
+          "text": "{look_wings_name@sel_wings}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 160,
+          "text": "Try on",
+          "action": {
+            "type": "tryon",
+            "slot": "wings",
+            "vnum": "{look_wings_vnum@sel_wings}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 172,
+          "y": 74,
+          "w": 160,
+          "text": "Remove all",
+          "action": {
+            "type": "tryon_reset"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 104,
+          "w": 420,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 110,
+          "w": 420,
+          "text": "Trying on: {look_tried}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 130,
+          "w": 420,
+          "text": "Only you see this – nothing goes to the server."
+        }
+      ]
+    },
+    {
+      "title": "Outfits",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 420,
+          "text": "Choose from the list (type to search):"
+        },
+        {
+          "type": "dropdown",
+          "x": 4,
+          "y": 20,
+          "w": 420,
+          "var": "sel_suit",
+          "source": "suit",
+          "text": "Choose…",
+          "filter": true,
+          "rows": 10
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 50,
+          "w": 420,
+          "text": "{look_suit_name@sel_suit}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 160,
+          "text": "Try on",
+          "action": {
+            "type": "tryon",
+            "slot": "suit",
+            "vnum": "{look_suit_vnum@sel_suit}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 172,
+          "y": 74,
+          "w": 160,
+          "text": "Remove all",
+          "action": {
+            "type": "tryon_reset"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 104,
+          "w": 420,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 110,
+          "w": 420,
+          "text": "Trying on: {look_tried}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 130,
+          "w": 420,
+          "text": "Only you see this – nothing goes to the server."
+        }
+      ]
+    },
+    {
+      "title": "Costume hats",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 420,
+          "text": "Choose from the list (type to search):"
+        },
+        {
+          "type": "dropdown",
+          "x": 4,
+          "y": 20,
+          "w": 420,
+          "var": "sel_chat",
+          "source": "chat",
+          "text": "Choose…",
+          "filter": true,
+          "rows": 10
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 50,
+          "w": 420,
+          "text": "{look_chat_name@sel_chat}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 160,
+          "text": "Try on",
+          "action": {
+            "type": "tryon",
+            "slot": "chat",
+            "vnum": "{look_chat_vnum@sel_chat}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 172,
+          "y": 74,
+          "w": 160,
+          "text": "Remove all",
+          "action": {
+            "type": "tryon_reset"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 104,
+          "w": 420,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 110,
+          "w": 420,
+          "text": "Trying on: {look_tried}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 130,
+          "w": 420,
+          "text": "Only you see this – nothing goes to the server."
+        }
+      ]
+    },
+    {
+      "title": "Weapon skins",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 420,
+          "text": "Choose from the list (type to search):"
+        },
+        {
+          "type": "dropdown",
+          "x": 4,
+          "y": 20,
+          "w": 420,
+          "var": "sel_wskin",
+          "source": "wskin",
+          "text": "Choose…",
+          "filter": true,
+          "rows": 10
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 50,
+          "w": 420,
+          "text": "{look_wskin_name@sel_wskin}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 160,
+          "text": "Try on",
+          "action": {
+            "type": "tryon",
+            "slot": "wskin",
+            "vnum": "{look_wskin_vnum@sel_wskin}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 172,
+          "y": 74,
+          "w": 160,
+          "text": "Remove all",
+          "action": {
+            "type": "tryon_reset"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 104,
+          "w": 420,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 110,
+          "w": 420,
+          "text": "Trying on: {look_tried}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 130,
+          "w": 420,
+          "text": "Only you see this – nothing goes to the server."
+        }
+      ]
+    },
+    {
+      "title": "Masks",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 420,
+          "text": "Choose from the list (type to search):"
+        },
+        {
+          "type": "dropdown",
+          "x": 4,
+          "y": 20,
+          "w": 420,
+          "var": "sel_mask",
+          "source": "mask",
+          "text": "Choose…",
+          "filter": true,
+          "rows": 10
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 50,
+          "w": 420,
+          "text": "{look_mask_name@sel_mask}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 160,
+          "text": "Try on",
+          "action": {
+            "type": "tryon",
+            "slot": "mask",
+            "vnum": "{look_mask_vnum@sel_mask}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 172,
+          "y": 74,
+          "w": 160,
+          "text": "Remove all",
+          "action": {
+            "type": "tryon_reset"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 104,
+          "w": 420,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 110,
+          "w": 420,
+          "text": "Trying on: {look_tried}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 130,
+          "w": 420,
+          "text": "Only you see this – nothing goes to the server."
+        }
+      ]
+    },
+    {
+      "title": "Hats",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 420,
+          "text": "Choose from the list (type to search):"
+        },
+        {
+          "type": "dropdown",
+          "x": 4,
+          "y": 20,
+          "w": 420,
+          "var": "sel_hat",
+          "source": "hat",
+          "text": "Choose…",
+          "filter": true,
+          "rows": 10
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 50,
+          "w": 420,
+          "text": "{look_hat_name@sel_hat}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 160,
+          "text": "Try on",
+          "action": {
+            "type": "tryon",
+            "slot": "hat",
+            "vnum": "{look_hat_vnum@sel_hat}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 172,
+          "y": 74,
+          "w": 160,
+          "text": "Remove all",
+          "action": {
+            "type": "tryon_reset"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 104,
+          "w": 420,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 110,
+          "w": 420,
+          "text": "Trying on: {look_tried}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 130,
+          "w": 420,
+          "text": "Only you see this – nothing goes to the server."
+        }
+      ]
+    }
+  ]
+}

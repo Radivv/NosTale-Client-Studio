@@ -1,0 +1,43 @@
+{
+  "id": "achievement_popup",
+  "title": "Achievement unlocked!",
+  "x": 340,
+  "y": 40,
+  "w": 320,
+  "h": 100,
+  "close": true,
+  "visible": false,
+  "showOn": "achievement",
+  "hideAfter": 6000,
+  "widgets": [
+    {
+      "type": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 300,
+      "h": 3,
+      "color": "#e6c34a"
+    },
+    {
+      "type": "label",
+      "x": 8,
+      "y": 10,
+      "w": 290,
+      "text": "{ach_last_name}"
+    },
+    {
+      "type": "label",
+      "x": 8,
+      "y": 30,
+      "w": 290,
+      "text": "{ach_last_desc}"
+    },
+    {
+      "type": "label",
+      "x": 8,
+      "y": 50,
+      "w": 290,
+      "text": "{ach_last_reward}"
+    }
+  ]
+}

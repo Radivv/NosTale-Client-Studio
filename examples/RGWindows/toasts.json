@@ -1,0 +1,34 @@
+{
+  "id": "toasts",
+  "title": "Notifications",
+  "anchor": "topright",
+  "x": 12,
+  "y": 120,
+  "w": 320,
+  "h": 110,
+  "close": false,
+  "autoVisible": "{toast_any}",
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 300,
+      "text": "{toast1}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 20,
+      "w": 300,
+      "text": "{toast2}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 40,
+      "w": 300,
+      "text": "{toast3}"
+    }
+  ]
+}

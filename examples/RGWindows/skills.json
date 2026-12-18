@@ -1,0 +1,404 @@
+{
+  "id": "skills",
+  "title": "Skill keys",
+  "x": 300,
+  "y": 120,
+  "w": 340,
+  "h": 290,
+  "close": true,
+  "hotkey": "NUM4",
+  "visible": false,
+  "saveVars": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+  ],
+  "binds": [
+    {
+      "key": "ALT+1",
+      "action": {
+        "type": "skill",
+        "vnum": "{var:s1}"
+      }
+    },
+    {
+      "key": "ALT+2",
+      "action": {
+        "type": "skill",
+        "vnum": "{var:s2}"
+      }
+    },
+    {
+      "key": "ALT+3",
+      "action": {
+        "type": "skill",
+        "vnum": "{var:s3}"
+      }
+    },
+    {
+      "key": "ALT+4",
+      "action": {
+        "type": "skill",
+        "vnum": "{var:s4}"
+      }
+    },
+    {
+      "key": "ALT+5",
+      "action": {
+        "type": "skill",
+        "vnum": "{var:s5}"
+      }
+    },
+    {
+      "key": "ALT+6",
+      "action": {
+        "type": "skill",
+        "vnum": "{var:s6}"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "title": "Keys",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Enter the skill number (see the List tab)."
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 25,
+          "w": 50,
+          "text": "Alt+1"
+        },
+        {
+          "type": "edit",
+          "x": 56,
+          "y": 22,
+          "w": 60,
+          "var": "s1",
+          "text": "0"
+        },
+        {
+          "type": "label",
+          "x": 124,
+          "y": 25,
+          "w": 190,
+          "text": "{skill_name@s1}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 51,
+          "w": 50,
+          "text": "Alt+2"
+        },
+        {
+          "type": "edit",
+          "x": 56,
+          "y": 48,
+          "w": 60,
+          "var": "s2",
+          "text": "0"
+        },
+        {
+          "type": "label",
+          "x": 124,
+          "y": 51,
+          "w": 190,
+          "text": "{skill_name@s2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 77,
+          "w": 50,
+          "text": "Alt+3"
+        },
+        {
+          "type": "edit",
+          "x": 56,
+          "y": 74,
+          "w": 60,
+          "var": "s3",
+          "text": "0"
+        },
+        {
+          "type": "label",
+          "x": 124,
+          "y": 77,
+          "w": 190,
+          "text": "{skill_name@s3}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 103,
+          "w": 50,
+          "text": "Alt+4"
+        },
+        {
+          "type": "edit",
+          "x": 56,
+          "y": 100,
+          "w": 60,
+          "var": "s4",
+          "text": "0"
+        },
+        {
+          "type": "label",
+          "x": 124,
+          "y": 103,
+          "w": 190,
+          "text": "{skill_name@s4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 129,
+          "w": 50,
+          "text": "Alt+5"
+        },
+        {
+          "type": "edit",
+          "x": 56,
+          "y": 126,
+          "w": 60,
+          "var": "s5",
+          "text": "0"
+        },
+        {
+          "type": "label",
+          "x": 124,
+          "y": 129,
+          "w": 190,
+          "text": "{skill_name@s5}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 155,
+          "w": 50,
+          "text": "Alt+6"
+        },
+        {
+          "type": "edit",
+          "x": 56,
+          "y": 152,
+          "w": 60,
+          "var": "s6",
+          "text": "0"
+        },
+        {
+          "type": "label",
+          "x": 124,
+          "y": 155,
+          "w": 190,
+          "text": "{skill_name@s6}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 184,
+          "w": 300,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 190,
+          "w": 310,
+          "text": "Target: {target_type} / {target_id}  (none = self)"
+        }
+      ]
+    },
+    {
+      "title": "List",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 310,
+          "text": "Your skills: {skill_count}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 18,
+          "w": 155,
+          "text": "{skill1}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 35,
+          "w": 155,
+          "text": "{skill2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 52,
+          "w": 155,
+          "text": "{skill3}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 69,
+          "w": 155,
+          "text": "{skill4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 86,
+          "w": 155,
+          "text": "{skill5}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 103,
+          "w": 155,
+          "text": "{skill6}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 120,
+          "w": 155,
+          "text": "{skill7}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 137,
+          "w": 155,
+          "text": "{skill8}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 154,
+          "w": 155,
+          "text": "{skill9}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 171,
+          "w": 155,
+          "text": "{skill10}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 188,
+          "w": 155,
+          "text": "{skill11}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 205,
+          "w": 155,
+          "text": "{skill12}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 18,
+          "w": 155,
+          "text": "{skill13}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 35,
+          "w": 155,
+          "text": "{skill14}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 52,
+          "w": 155,
+          "text": "{skill15}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 69,
+          "w": 155,
+          "text": "{skill16}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 86,
+          "w": 155,
+          "text": "{skill17}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 103,
+          "w": 155,
+          "text": "{skill18}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 120,
+          "w": 155,
+          "text": "{skill19}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 137,
+          "w": 155,
+          "text": "{skill20}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 154,
+          "w": 155,
+          "text": "{skill21}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 171,
+          "w": 155,
+          "text": "{skill22}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 188,
+          "w": 155,
+          "text": "{skill23}"
+        },
+        {
+          "type": "label",
+          "x": 162,
+          "y": 205,
+          "w": 155,
+          "text": "{skill24}"
+        }
+      ]
+    }
+  ]
+}

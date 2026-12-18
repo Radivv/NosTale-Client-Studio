@@ -1,0 +1,265 @@
+{
+  "id": "upgrade_manager",
+  "title": "Upgrade manager",
+  "x": 240,
+  "y": 70,
+  "w": 420,
+  "h": 460,
+  "close": true,
+  "hotkey": "SHIFT+F6",
+  "visible": false,
+  "pages": [
+    {
+      "title": "Upgrading",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 380,
+          "text": "Drag up to 5 items from your backpack:"
+        },
+        {
+          "type": "slot",
+          "x": 18,
+          "y": 20,
+          "var": "u1"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 68,
+          "w": 74,
+          "text": "+{inv_upgrade@u1}"
+        },
+        {
+          "type": "slot",
+          "x": 94,
+          "y": 20,
+          "var": "u2"
+        },
+        {
+          "type": "label",
+          "x": 80,
+          "y": 68,
+          "w": 74,
+          "text": "+{inv_upgrade@u2}"
+        },
+        {
+          "type": "slot",
+          "x": 170,
+          "y": 20,
+          "var": "u3"
+        },
+        {
+          "type": "label",
+          "x": 156,
+          "y": 68,
+          "w": 74,
+          "text": "+{inv_upgrade@u3}"
+        },
+        {
+          "type": "slot",
+          "x": 246,
+          "y": 20,
+          "var": "u4"
+        },
+        {
+          "type": "label",
+          "x": 232,
+          "y": 68,
+          "w": 74,
+          "text": "+{inv_upgrade@u4}"
+        },
+        {
+          "type": "slot",
+          "x": 322,
+          "y": 20,
+          "var": "u5"
+        },
+        {
+          "type": "label",
+          "x": 308,
+          "y": 68,
+          "w": 74,
+          "text": "+{inv_upgrade@u5}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 90,
+          "w": 380,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 98,
+          "w": 200,
+          "text": "Target level: +{var:goal}"
+        },
+        {
+          "type": "slider",
+          "x": 200,
+          "y": 96,
+          "w": 180,
+          "var": "goal",
+          "min": 1,
+          "max": 10,
+          "value": 7
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 122,
+          "w": 380,
+          "text": "Average cost for item 1: {upm_cost@u1@goal} gold, cella {upm_mat@u1@goal}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 140,
+          "w": 380,
+          "text": "Average tries: {upm_tries@u1@goal}"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 164,
+          "w": 186,
+          "text": "Upgrade to target",
+          "action": {
+            "type": "send",
+            "packet": "rg_upm {var:goal} {inv_slot@u1} {inv_slot@u2} {inv_slot@u3} {inv_slot@u4} {inv_slot@u5}"
+          }
+        },
+        {
+          "type": "button",
+          "x": 196,
+          "y": 164,
+          "w": 186,
+          "text": "Clear log",
+          "action": {
+            "type": "recv",
+            "packet": "rg_upm_clear"
+          }
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 194,
+          "w": 380,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 200,
+          "w": 380,
+          "text": "{upm_summary}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 220,
+          "w": 380,
+          "text": "{upm_log1}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 237,
+          "w": 380,
+          "text": "{upm_log2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 254,
+          "w": 380,
+          "text": "{upm_log3}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 271,
+          "w": 380,
+          "text": "{upm_log4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 288,
+          "w": 380,
+          "text": "{upm_log5}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 305,
+          "w": 380,
+          "text": "{upm_log6}"
+        }
+      ]
+    },
+    {
+      "title": "Test",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 380,
+          "text": "Fake server replies:"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 22,
+          "w": 370,
+          "text": "Upgrade run (3 items)",
+          "action": [
+            {
+              "type": "recv",
+              "packet": "rg_upm_clear"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_upm_result 3 1 5 ok"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_upm_result 3 1 6 ok"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_upm_result 3 1 6 fail"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_upm_result 3 1 7 ok"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_upm_result 4 16 4 ok"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_upm_result 4 16 4 destroy"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_upm_result 5 69 7 ok"
+            },
+            {
+              "type": "recv",
+              "packet": "rg_upm_done 5 1 1 412000"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

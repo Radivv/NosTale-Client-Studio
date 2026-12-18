@@ -1,0 +1,205 @@
+{
+  "id": "betting",
+  "title": "Equipment betting",
+  "x": 280,
+  "y": 90,
+  "w": 460,
+  "h": 300,
+  "close": true,
+  "hotkey": "SHIFT+F8",
+  "visible": false,
+  "pages": [
+    {
+      "title": "Wheel",
+      "widgets": [
+        {
+          "type": "slot",
+          "x": 4,
+          "y": 0,
+          "var": "bet"
+        },
+        {
+          "type": "label",
+          "x": 60,
+          "y": 0,
+          "w": 320,
+          "text": "{item_name@bet}  +{inv_upgrade@bet}"
+        },
+        {
+          "type": "label",
+          "x": 60,
+          "y": 18,
+          "w": 320,
+          "text": "{bet_state}"
+        },
+        {
+          "type": "progress",
+          "x": 60,
+          "y": 38,
+          "w": 310,
+          "h": 6,
+          "value": "{bet_spin}",
+          "max": 100,
+          "color": "#e6c34a"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 54,
+          "w": 420,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 62,
+          "w": 186,
+          "text": "{bet_o1}"
+        },
+        {
+          "type": "label",
+          "x": 194,
+          "y": 62,
+          "w": 186,
+          "text": "{bet_o2}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 84,
+          "w": 186,
+          "text": "{bet_o3}"
+        },
+        {
+          "type": "label",
+          "x": 194,
+          "y": 84,
+          "w": 186,
+          "text": "{bet_o4}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 106,
+          "w": 186,
+          "text": "{bet_o5}"
+        },
+        {
+          "type": "label",
+          "x": 194,
+          "y": 106,
+          "w": 186,
+          "text": "{bet_o6}"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 128,
+          "w": 186,
+          "text": "{bet_o7}"
+        },
+        {
+          "type": "label",
+          "x": 194,
+          "y": 128,
+          "w": 186,
+          "text": "{bet_o8}"
+        },
+        {
+          "type": "rect",
+          "x": 4,
+          "y": 152,
+          "w": 420,
+          "h": 1,
+          "color": "#8c6f33"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 160,
+          "w": 136,
+          "text": "Bet: safe",
+          "action": {
+            "type": "send",
+            "packet": "rg_bet {inv_slot@bet} 0"
+          }
+        },
+        {
+          "type": "button",
+          "x": 146,
+          "y": 160,
+          "w": 136,
+          "text": "Bet: risky",
+          "action": {
+            "type": "send",
+            "packet": "rg_bet {inv_slot@bet} 1"
+          }
+        },
+        {
+          "type": "button",
+          "x": 288,
+          "y": 160,
+          "w": 136,
+          "text": "Bet: all in",
+          "action": {
+            "type": "send",
+            "packet": "rg_bet {inv_slot@bet} 2"
+          }
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 190,
+          "w": 380,
+          "text": "The server draws the result, the window only spins the wheel."
+        }
+      ]
+    },
+    {
+      "title": "Test",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 380,
+          "text": "Fake draw (no server):"
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 22,
+          "w": 370,
+          "text": "Win: +1 level",
+          "action": {
+            "type": "recv",
+            "packet": "rg_bet_result 1 You won! +7 → +8"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 48,
+          "w": 370,
+          "text": "Loss: destroyed",
+          "action": {
+            "type": "recv",
+            "packet": "rg_bet_result 5 Item destroyed"
+          }
+        },
+        {
+          "type": "button",
+          "x": 4,
+          "y": 74,
+          "w": 370,
+          "text": "Custom wheel from server (8 fields)",
+          "action": {
+            "type": "recv",
+            "packet": "rg_bet_wheel +1|+2|+3|No change|-1|-2|Destroyed|Jackpot +5"
+          }
+        }
+      ]
+    }
+  ]
+}

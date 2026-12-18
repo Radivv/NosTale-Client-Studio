@@ -1,0 +1,314 @@
+{
+  "id": "item_bar",
+  "title": "Item bar",
+  "x": 300,
+  "y": 520,
+  "w": 410,
+  "h": 150,
+  "close": true,
+  "hotkey": "NUM5",
+  "visible": false,
+  "saveVars": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7",
+    "q8"
+  ],
+  "binds": [
+    {
+      "key": "CTRL+1",
+      "action": {
+        "type": "useitem",
+        "vnum": "{var:q1}"
+      }
+    },
+    {
+      "key": "CTRL+2",
+      "action": {
+        "type": "useitem",
+        "vnum": "{var:q2}"
+      }
+    },
+    {
+      "key": "CTRL+3",
+      "action": {
+        "type": "useitem",
+        "vnum": "{var:q3}"
+      }
+    },
+    {
+      "key": "CTRL+4",
+      "action": {
+        "type": "useitem",
+        "vnum": "{var:q4}"
+      }
+    },
+    {
+      "key": "CTRL+5",
+      "action": {
+        "type": "useitem",
+        "vnum": "{var:q5}"
+      }
+    },
+    {
+      "key": "CTRL+6",
+      "action": {
+        "type": "useitem",
+        "vnum": "{var:q6}"
+      }
+    },
+    {
+      "key": "CTRL+7",
+      "action": {
+        "type": "useitem",
+        "vnum": "{var:q7}"
+      }
+    },
+    {
+      "key": "CTRL+8",
+      "action": {
+        "type": "useitem",
+        "vnum": "{var:q8}"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "title": "Bar",
+      "widgets": [
+        {
+          "type": "slot",
+          "x": 0,
+          "y": 0,
+          "var": "q1"
+        },
+        {
+          "type": "label",
+          "x": 0,
+          "y": 46,
+          "w": 46,
+          "text": "{inv_count@q1}"
+        },
+        {
+          "type": "label",
+          "x": 0,
+          "y": 62,
+          "w": 46,
+          "text": "C+1"
+        },
+        {
+          "type": "slot",
+          "x": 48,
+          "y": 0,
+          "var": "q2"
+        },
+        {
+          "type": "label",
+          "x": 48,
+          "y": 46,
+          "w": 46,
+          "text": "{inv_count@q2}"
+        },
+        {
+          "type": "label",
+          "x": 48,
+          "y": 62,
+          "w": 46,
+          "text": "C+2"
+        },
+        {
+          "type": "slot",
+          "x": 96,
+          "y": 0,
+          "var": "q3"
+        },
+        {
+          "type": "label",
+          "x": 96,
+          "y": 46,
+          "w": 46,
+          "text": "{inv_count@q3}"
+        },
+        {
+          "type": "label",
+          "x": 96,
+          "y": 62,
+          "w": 46,
+          "text": "C+3"
+        },
+        {
+          "type": "slot",
+          "x": 144,
+          "y": 0,
+          "var": "q4"
+        },
+        {
+          "type": "label",
+          "x": 144,
+          "y": 46,
+          "w": 46,
+          "text": "{inv_count@q4}"
+        },
+        {
+          "type": "label",
+          "x": 144,
+          "y": 62,
+          "w": 46,
+          "text": "C+4"
+        },
+        {
+          "type": "slot",
+          "x": 192,
+          "y": 0,
+          "var": "q5"
+        },
+        {
+          "type": "label",
+          "x": 192,
+          "y": 46,
+          "w": 46,
+          "text": "{inv_count@q5}"
+        },
+        {
+          "type": "label",
+          "x": 192,
+          "y": 62,
+          "w": 46,
+          "text": "C+5"
+        },
+        {
+          "type": "slot",
+          "x": 240,
+          "y": 0,
+          "var": "q6"
+        },
+        {
+          "type": "label",
+          "x": 240,
+          "y": 46,
+          "w": 46,
+          "text": "{inv_count@q6}"
+        },
+        {
+          "type": "label",
+          "x": 240,
+          "y": 62,
+          "w": 46,
+          "text": "C+6"
+        },
+        {
+          "type": "slot",
+          "x": 288,
+          "y": 0,
+          "var": "q7"
+        },
+        {
+          "type": "label",
+          "x": 288,
+          "y": 46,
+          "w": 46,
+          "text": "{inv_count@q7}"
+        },
+        {
+          "type": "label",
+          "x": 288,
+          "y": 62,
+          "w": 46,
+          "text": "C+7"
+        },
+        {
+          "type": "slot",
+          "x": 336,
+          "y": 0,
+          "var": "q8"
+        },
+        {
+          "type": "label",
+          "x": 336,
+          "y": 46,
+          "w": 46,
+          "text": "{inv_count@q8}"
+        },
+        {
+          "type": "label",
+          "x": 336,
+          "y": 62,
+          "w": 46,
+          "text": "C+8"
+        }
+      ]
+    },
+    {
+      "title": "List",
+      "widgets": [
+        {
+          "type": "label",
+          "x": 4,
+          "y": 0,
+          "w": 360,
+          "text": "Drag an item from your backpack onto a slot."
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 18,
+          "w": 360,
+          "text": "Ctrl+1:  {item_name@q1}  ({inv_count@q1} pcs)"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 36,
+          "w": 360,
+          "text": "Ctrl+2:  {item_name@q2}  ({inv_count@q2} pcs)"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 54,
+          "w": 360,
+          "text": "Ctrl+3:  {item_name@q3}  ({inv_count@q3} pcs)"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 72,
+          "w": 360,
+          "text": "Ctrl+4:  {item_name@q4}  ({inv_count@q4} pcs)"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 90,
+          "w": 360,
+          "text": "Ctrl+5:  {item_name@q5}  ({inv_count@q5} pcs)"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 108,
+          "w": 360,
+          "text": "Ctrl+6:  {item_name@q6}  ({inv_count@q6} pcs)"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 126,
+          "w": 360,
+          "text": "Ctrl+7:  {item_name@q7}  ({inv_count@q7} pcs)"
+        },
+        {
+          "type": "label",
+          "x": 4,
+          "y": 144,
+          "w": 360,
+          "text": "Ctrl+8:  {item_name@q8}  ({inv_count@q8} pcs)"
+        }
+      ]
+    }
+  ]
+}

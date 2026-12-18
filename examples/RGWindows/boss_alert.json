@@ -1,0 +1,30 @@
+{
+  "id": "boss_alert",
+  "title": "Warning!",
+  "anchor": "center",
+  "x": 0,
+  "y": -140,
+  "w": 300,
+  "h": 80,
+  "close": false,
+  "visible": false,
+  "showOn": "boss_warn",
+  "hideAfter": 2500,
+  "widgets": [
+    {
+      "type": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 280,
+      "h": 3,
+      "color": "#c83c3c"
+    },
+    {
+      "type": "label",
+      "x": 8,
+      "y": 12,
+      "w": 270,
+      "text": "{boss_warn}"
+    }
+  ]
+}

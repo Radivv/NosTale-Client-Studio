@@ -1,0 +1,140 @@
+{
+  "id": "stats",
+  "title": "Session statistics",
+  "x": 20,
+  "y": 140,
+  "w": 260,
+  "h": 340,
+  "close": true,
+  "hotkey": "F5",
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 0,
+      "w": 230,
+      "text": "Session time: {session}"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 20,
+      "w": 230,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 28,
+      "w": 230,
+      "text": "Damage: {dmg}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 46,
+      "w": 230,
+      "text": "DPS (10 s): {dps}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 64,
+      "w": 230,
+      "text": "Hits: {hits}, misses: {misses}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 82,
+      "w": 230,
+      "text": "Crits: {crits}, max hit: {maxhit}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 100,
+      "w": 230,
+      "text": "Monsters killed: {kills}"
+    },
+    {
+      "type": "rect",
+      "x": 4,
+      "y": 122,
+      "w": 230,
+      "h": 1,
+      "color": "#8c6f33"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 130,
+      "w": 230,
+      "text": "EXP gained: {exp_gain}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 148,
+      "w": 230,
+      "text": "EXP per hour: {exp_h}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 166,
+      "w": 230,
+      "text": "Level: {level} ({exp_pct}%)"
+    },
+    {
+      "type": "progress",
+      "x": 4,
+      "y": 184,
+      "w": 230,
+      "h": 8,
+      "value": "{exp_pct}",
+      "max": 100,
+      "color": "#3c6ee6"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 198,
+      "w": 230,
+      "text": "Gold gained: {gold_gain}"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 216,
+      "w": 230,
+      "text": "Gold per hour: {gold_h}"
+    },
+    {
+      "type": "button",
+      "x": 4,
+      "y": 280,
+      "w": 110,
+      "text": "Reset",
+      "action": {
+        "type": "reset",
+        "what": "stats"
+      }
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 236,
+      "w": 230,
+      "text": "To next level: {exp_left} EXP"
+    },
+    {
+      "type": "label",
+      "x": 4,
+      "y": 254,
+      "w": 230,
+      "text": "At this pace: {exp_eta}"
+    }
+  ]
+}

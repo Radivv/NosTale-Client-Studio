@@ -1,0 +1,22 @@
+{
+  "id": "tip",
+  "title": "Tip",
+  "anchor": "bottom",
+  "x": 0,
+  "y": 150,
+  "w": 460,
+  "h": 80,
+  "close": true,
+  "visible": false,
+  "showOn": "map_change",
+  "hideAfter": 8000,
+  "widgets": [
+    {
+      "type": "label",
+      "x": 4,
+      "y": 4,
+      "w": 430,
+      "text": "{tip}"
+    }
+  ]
+}
