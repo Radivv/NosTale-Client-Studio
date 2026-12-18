@@ -24,24 +24,48 @@ figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radi
 figure img{width:100%;display:block;aspect-ratio:4/3;object-fit:contain;background:#14161b}
 figcaption{padding:8px 12px;color:var(--dim);font-size:14px;text-transform:capitalize}
 footer{color:#5f6672;font-size:13px;margin-top:36px}
+.langs{display:flex;gap:4px;justify-content:flex-end;margin-bottom:10px}
+.langs a{padding:6px 10px;border-radius:8px;color:var(--dim);text-decoration:none;font-size:14px}
+.langs a:hover{color:var(--text);background:var(--panel)}.langs a[aria-current]{color:var(--gold);font-weight:600}
+.langs a:focus-visible{outline:2px solid #7cc4ff;outline-offset:2px}
 </style></head><body><div class="wrap">
+<nav class="langs" id="langs" aria-label="Language"></nav>
 <div class="hero"><img src="images/hero.png" alt="NosTale Client Studio: game-style windows for the NosTale client"></div>
-<h1>NosTale <span>Client Studio</span> - try it live</h1>
-<p class="lead">The Widget Studio runs right here in your browser. Drag elements onto a game-style window, see it with sample data and download the finished JSON file - no install, nothing to sign up for.</p>
+<h1>NosTale <span>Client Studio</span> - <b id="h1" style="font-weight:inherit"></b></h1>
+<p class="lead" id="lead"></p>
 <div class="btns">
-<a class="btn gold" href="studio/">▶ Open the Widget Studio</a>
-<a class="btn" href="site/">User guide (6 languages)</a>
+<a class="btn gold" href="studio/" id="open"></a>
+<a class="btn" href="site/" id="guide"></a>
 <a class="btn" href="https://github.com/Radivv/NosTale-Client-Studio">GitHub</a>
-<a class="btn" href="https://github.com/Radivv/NosTale-Client-Studio/releases/latest">Download the mod</a>
+<a class="btn" href="https://github.com/Radivv/NosTale-Client-Studio/releases/latest" id="dl"></a>
 </div>
-<h2>What to try in the demo</h2>
-<div class="steps">
-<div><b>1. Load an example</b><span>Pick one of the ready-made windows (wheel of fortune, achievements, shop…) from the examples list.</span></div>
-<div><b>2. Change it</b><span>Drag a button or a label, edit its text and colour, add a new element from the palette.</span></div>
-<div><b>3. Download the JSON</b><span>The file you get is exactly what the mod loads in game from the RGWindows folder.</span></div>
+<h2 id="try"></h2>
+<div class="steps" id="steps"></div>
+<a class="studio" href="studio/" style="display:block"><img id="shot" src="images/studio.png" alt=""></a>
+<h2 id="wins"></h2>
+<div class="grid"><figure><img loading="lazy" src="images/windows/achievements.png" alt="achievements"><figcaption>achievements</figcaption></figure><figure><img loading="lazy" src="images/windows/admin.png" alt="admin"><figcaption>admin</figcaption></figure><figure><img loading="lazy" src="images/windows/bestiary.png" alt="bestiary"><figcaption>bestiary</figcaption></figure><figure><img loading="lazy" src="images/windows/betting.png" alt="betting"><figcaption>betting</figcaption></figure><figure><img loading="lazy" src="images/windows/calculator.png" alt="calculator"><figcaption>calculator</figcaption></figure><figure><img loading="lazy" src="images/windows/controls.png" alt="controls"><figcaption>controls</figcaption></figure><figure><img loading="lazy" src="images/windows/daily.png" alt="daily"><figcaption>daily</figcaption></figure><figure><img loading="lazy" src="images/windows/drops.png" alt="drops"><figcaption>drops</figcaption></figure><figure><img loading="lazy" src="images/windows/encyclopedia.png" alt="encyclopedia"><figcaption>encyclopedia</figcaption></figure><figure><img loading="lazy" src="images/windows/event_calendar.png" alt="event calendar"><figcaption>event calendar</figcaption></figure><figure><img loading="lazy" src="images/windows/fitting_room.png" alt="fitting room"><figcaption>fitting room</figcaption></figure><figure><img loading="lazy" src="images/windows/fortune_wheel.png" alt="fortune wheel"><figcaption>fortune wheel</figcaption></figure></div>
+<footer id="foot"></footer>
 </div>
-<a class="studio" href="studio/" style="display:block"><img src="images/studio.png" alt="The Widget Studio editing a window - click to open it"></a>
-<h2>Windows that ship with the mod</h2>
-<div class="grid"><figure><img loading="lazy" src="images/windows/achievements.png" alt="achievements window"><figcaption>achievements</figcaption></figure><figure><img loading="lazy" src="images/windows/admin.png" alt="admin window"><figcaption>admin</figcaption></figure><figure><img loading="lazy" src="images/windows/bestiary.png" alt="bestiary window"><figcaption>bestiary</figcaption></figure><figure><img loading="lazy" src="images/windows/betting.png" alt="betting window"><figcaption>betting</figcaption></figure><figure><img loading="lazy" src="images/windows/calculator.png" alt="calculator window"><figcaption>calculator</figcaption></figure><figure><img loading="lazy" src="images/windows/controls.png" alt="controls window"><figcaption>controls</figcaption></figure><figure><img loading="lazy" src="images/windows/daily.png" alt="daily window"><figcaption>daily</figcaption></figure><figure><img loading="lazy" src="images/windows/drops.png" alt="drops window"><figcaption>drops</figcaption></figure><figure><img loading="lazy" src="images/windows/encyclopedia.png" alt="encyclopedia window"><figcaption>encyclopedia</figcaption></figure><figure><img loading="lazy" src="images/windows/event_calendar.png" alt="event calendar window"><figcaption>event calendar</figcaption></figure><figure><img loading="lazy" src="images/windows/fitting_room.png" alt="fitting room window"><figcaption>fitting room</figcaption></figure><figure><img loading="lazy" src="images/windows/fortune_wheel.png" alt="fortune wheel window"><figcaption>fortune wheel</figcaption></figure></div>
-<footer>NosTale is a trademark of Gameforge 4D GmbH / Entwell Co., Ltd. This project is not affiliated with them. The window pictures are drawn by the Studio, not taken from the game. © 2026 Radivv (RG.LAB), MIT licence.</footer>
-</div></body></html>
+<script>
+const TX = {"en": {"h1": "try it live", "lead": "The Widget Studio runs right here in your browser. Drag elements onto a game-style window, see it with sample data and download the finished JSON file - no install, nothing to sign up for.", "open": "▶ Open the Widget Studio", "guide": "User guide (6 languages)", "dl": "Download the mod", "try": "What to try in the demo", "s": [["1. Load an example", "Pick one of the ready-made windows (wheel of fortune, achievements, shop…) from the examples list."], ["2. Change it", "Drag a button or a label, edit its text and colour, add a new element from the palette."], ["3. Download the JSON", "The file you get is exactly what the mod loads in game from the RGWindows folder."]], "wins": "Windows that ship with the mod", "alt": "The Widget Studio editing a window - click to open it", "foot": "NosTale is a trademark of Gameforge 4D GmbH / Entwell Co., Ltd. This project is not affiliated with them. The window pictures are drawn by the Studio, not taken from the game. © 2026 Radivv (RG.LAB), MIT licence."}, "pl": {"h1": "wypróbuj na żywo", "lead": "Widget Studio działa tutaj, w Twojej przeglądarce. Przeciągaj elementy na okno w stylu gry, zobacz je z przykładowymi danymi i pobierz gotowy plik JSON - bez instalacji i bez rejestracji.", "open": "▶ Otwórz Widget Studio", "guide": "Poradnik (6 języków)", "dl": "Pobierz moda", "try": "Co wypróbować w demo", "s": [["1. Wczytaj przykład", "Wybierz jedno z gotowych okien (koło fortuny, osiągnięcia, sklep…) z listy przykładów."], ["2. Zmień je", "Przeciągnij przycisk albo napis, zmień tekst i kolor, dodaj nowy element z palety."], ["3. Pobierz JSON", "Plik, który dostajesz, to dokładnie to, co mod wczytuje w grze z folderu RGWindows."]], "wins": "Okna dostarczane z modem", "alt": "Widget Studio podczas edycji okna - kliknij, żeby otworzyć", "foot": "NosTale to znak towarowy Gameforge 4D GmbH / Entwell Co., Ltd. Ten projekt nie jest z nimi powiązany. Obrazki okien rysuje Studio, nie pochodzą z gry. © 2026 Radivv (RG.LAB), licencja MIT."}, "de": {"h1": "live ausprobieren", "lead": "Das Widget Studio läuft direkt hier in deinem Browser. Zieh Elemente auf ein Fenster im Spielstil, sieh es mit Beispieldaten und lade die fertige JSON-Datei herunter - ohne Installation, ohne Anmeldung.", "open": "▶ Widget Studio öffnen", "guide": "Anleitung (6 Sprachen)", "dl": "Mod herunterladen", "try": "Was du in der Demo ausprobieren kannst", "s": [["1. Beispiel laden", "Wähle eines der fertigen Fenster (Glücksrad, Erfolge, Shop…) aus der Beispielliste."], ["2. Ändern", "Zieh einen Button oder ein Label, ändere Text und Farbe, füge ein neues Element aus der Palette hinzu."], ["3. JSON herunterladen", "Die Datei ist genau das, was der Mod im Spiel aus dem Ordner RGWindows lädt."]], "wins": "Fenster, die der Mod mitbringt", "alt": "Das Widget Studio beim Bearbeiten eines Fensters - zum Öffnen klicken", "foot": "NosTale ist eine Marke von Gameforge 4D GmbH / Entwell Co., Ltd. Dieses Projekt steht in keiner Verbindung zu ihnen. Die Fensterbilder zeichnet das Studio, sie stammen nicht aus dem Spiel. © 2026 Radivv (RG.LAB), MIT-Lizenz."}, "fr": {"h1": "essayez-le en direct", "lead": "Le Widget Studio fonctionne ici même, dans votre navigateur. Glissez des éléments sur une fenêtre au style du jeu, voyez-la avec des données d'exemple et téléchargez le fichier JSON fini - sans installation ni inscription.", "open": "▶ Ouvrir le Widget Studio", "guide": "Guide (6 langues)", "dl": "Télécharger le mod", "try": "À essayer dans la démo", "s": [["1. Charger un exemple", "Choisissez une des fenêtres prêtes (roue de la fortune, succès, boutique…) dans la liste d'exemples."], ["2. La modifier", "Glissez un bouton ou un texte, changez son texte et sa couleur, ajoutez un élément depuis la palette."], ["3. Télécharger le JSON", "Le fichier obtenu est exactement ce que le mod charge en jeu depuis le dossier RGWindows."]], "wins": "Fenêtres livrées avec le mod", "alt": "Le Widget Studio en train de modifier une fenêtre - cliquez pour l'ouvrir", "foot": "NosTale est une marque de Gameforge 4D GmbH / Entwell Co., Ltd. Ce projet n'est pas affilié à eux. Les images des fenêtres sont dessinées par le Studio, pas tirées du jeu. © 2026 Radivv (RG.LAB), licence MIT."}};
+const NAMES = {en:"English", pl:"Polski", de:"Deutsch", fr:"Français"};
+const q = new URLSearchParams(location.search).get("lang");
+const n2 = (navigator.language || "en").toLowerCase().slice(0, 2);
+const L = TX[q] ? q : (TX[n2] ? n2 : "en"), X = TX[L];
+document.documentElement.lang = L;
+for (const id of ["h1","lead","open","guide","dl","try","wins","foot"]) document.getElementById(id).textContent = X[id];
+document.getElementById("shot").alt = X.alt;
+const steps = document.getElementById("steps");
+for (const [t, d] of X.s) {
+  const box = document.createElement("div"), b = document.createElement("b"), s = document.createElement("span");
+  b.textContent = t; s.textContent = d; box.appendChild(b); box.appendChild(s); steps.appendChild(box);
+}
+const langs = document.getElementById("langs");
+for (const [code, name] of Object.entries(NAMES)) {
+  const a = document.createElement("a");
+  a.textContent = name; a.href = "?lang=" + code; a.lang = code; a.hreflang = code;
+  if (code === L) a.setAttribute("aria-current", "true");
+  langs.appendChild(a);
+}
+</script>
+</body></html>
