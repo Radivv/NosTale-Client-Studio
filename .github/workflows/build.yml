@@ -2,7 +2,7 @@ name: Build
 
 on:
   push:
-    branches-ignore: ['*-builds']
+    branches: [main]
     tags: ['v*']
   pull_request:
   workflow_dispatch:
@@ -42,17 +42,6 @@ jobs:
         with:
           name: RGClientStudio-${{ github.run_number }}
           path: dist/
-
-      # Copy of the build to the <branch>-builds branch (easy download without signing in to Actions).
-      - name: Publish to <branch>-builds
-        if: always() && github.event_name == 'push' && github.ref_type == 'branch'
-        env:
-          TOKEN: ${{ github.token }}
-        run: |
-          cd dist
-          git init -q && git checkout -q -b "${GITHUB_REF_NAME}-builds" && git add -A
-          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "build ${{ github.run_number }}"
-          git push -fq "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" "${GITHUB_REF_NAME}-builds"
 
       - name: Release (tag v*)
         if: github.ref_type == 'tag'
