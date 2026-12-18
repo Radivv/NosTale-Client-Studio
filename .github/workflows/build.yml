@@ -43,13 +43,16 @@ jobs:
           name: NosTaleClientStudio-${{ github.run_number }}
           path: dist/
 
+      - name: Zip for release
+        if: github.ref_type == 'tag'
+        run: |
+          cd dist && rm -f cfg.log build.log BUILD.txt
+          7z a -tzip "../NosTale-Client-Studio-${GITHUB_REF_NAME}.zip" . > /dev/null
+
       - name: Release (tag v*)
         if: github.ref_type == 'tag'
         uses: softprops/action-gh-release@v2
         with:
           files: |
+            NosTale-Client-Studio-${{ github.ref_name }}.zip
             dist/EWSF.EWS
-            dist/RGMod.ini
-            dist/RGWindows/*.json
-            dist/RGData/*
-            dist/RGLang/*
