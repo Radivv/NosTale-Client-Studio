@@ -40,7 +40,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: RGClientStudio-${{ github.run_number }}
+          name: NosTaleClientStudio-${{ github.run_number }}
           path: dist/
 
       - name: Release (tag v*)

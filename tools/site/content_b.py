@@ -3,14 +3,14 @@ C = {}
 
 C["fr"] = dict(
 name="Français",
-title="RG Client Studio",
+title="NosTale Client Studio",
 lead="Une surcouche pour le client NosTale 0.9.3 des serveurs privés : nouvelles fenêtres, succès, événements, cabine d'essayage, sondages, panneau admin et 8 langues. Tout se règle dans des fichiers texte, sans programmer.",
 nav=["Début","Installation","Raccourcis","Fenêtres","Vitrine et captures","Pour les admins de serveur","Pourquoi ainsi","Problèmes","Licences"],
 kbd_title="Tous les raccourcis",
 kbd_note="La même touche ouvre et ferme une fenêtre. Chaque raccourci se change dans le fichier de la fenêtre, champ hotkey.",
 k_rows=["Touches F","Maj + F","Pavé numérique","Actions"],
 actions=[("Alt+1 … 6","Compétences de la fenêtre des touches"),("Ctrl+1 … 8","Objets de la barre d'objets"),("Ctrl+K","Mode cinéma (rotation de la caméra)"),("Ctrl+P","Capture avec le logo du serveur"),("Ctrl+F12","Panneau admin"),("Alt+F1 … F7","Scènes pour captures")],
-start="""<p>RG Client Studio est le fichier <code>EWSF.EWS</code> que le jeu charge au démarrage. Il ne modifie pas les fichiers du jeu. Il ajoute ses propres fenêtres, lit les paquets et parle au serveur avec ses paquets <code>rg_…</code>.</p>
+start="""<p>NosTale Client Studio est le fichier <code>EWSF.EWS</code> que le jeu charge au démarrage. Il ne modifie pas les fichiers du jeu. Il ajoute ses propres fenêtres, lit les paquets et parle au serveur avec ses paquets <code>rg_…</code>.</p>
 <ul><li><b>Pour les joueurs :</b> statistiques, journal du butin, bestiaire, cabine d'essayage, barre d'objets, touches de compétences, roue de la fortune, tutoriel.</li>
 <li><b>Pour le serveur :</b> succès, tâches quotidiennes, classement, sondages, événements avec compte à rebours, récompenses de connexion, gestionnaire d'améliorations, perfection SP, paris, panneau admin.</li>
 <li><b>Pour les présentations :</b> mode vitrine avec données d'exemple, scènes prêtes et captures avec logo.</li></ul>""",
@@ -43,19 +43,19 @@ faq=[("Le jeu ne démarre pas ou bloque au choix du serveur","Remets le EWSF.EWS
 ("Discord n'affiche pas le statut","Vérifie app_id dans RGMod.ini et que Discord tourne sur le même ordinateur.")],
 lic="""<p>Le code est sous licence MIT. Il utilise NosTaleSDK (ApourtArtt), NosSDK, WidgetKit et ControllerSupport (bazizyon) ainsi que nlohmann/json, tous sous MIT. Leurs licences sont dans le dossier <code>third_party</code>.</p>
 <p>NosTale est une marque et la propriété de son éditeur. Ce projet n'y est pas affilié et ne contient aucun fichier du jeu.</p>""",
-foot="RG Client Studio · version 0.9.0 · documentation",
+foot="NosTale Client Studio · version 0.9.0 · documentation",
 )
 
 C["es"] = dict(
 name="Español",
-title="RG Client Studio",
+title="NosTale Client Studio",
 lead="Una capa para el cliente NosTale 0.9.3 de servidores privados: ventanas nuevas, logros, eventos, probador, encuestas, panel de administración y 8 idiomas. Todo se configura en archivos de texto, sin programar.",
 nav=["Inicio","Instalación","Atajos","Ventanas","Exhibición y capturas","Para dueños de servidor","Por qué así","Problemas","Licencias"],
 kbd_title="Todos los atajos",
 kbd_note="La misma tecla abre y cierra una ventana. Cada atajo se cambia en el archivo de la ventana, campo hotkey.",
 k_rows=["Teclas F","Mayús + F","Teclado numérico","Acciones"],
 actions=[("Alt+1 … 6","Habilidades de la ventana de teclas"),("Ctrl+1 … 8","Objetos de la barra de objetos"),("Ctrl+K","Modo cine (giro de cámara)"),("Ctrl+P","Captura con el logo del servidor"),("Ctrl+F12","Panel de administración"),("Alt+F1 … F7","Escenas para capturas")],
-start="""<p>RG Client Studio es el archivo <code>EWSF.EWS</code> que el juego carga al iniciar. No cambia los archivos del juego. Añade sus propias ventanas, lee paquetes y habla con el servidor mediante paquetes propios <code>rg_…</code>.</p>
+start="""<p>NosTale Client Studio es el archivo <code>EWSF.EWS</code> que el juego carga al iniciar. No cambia los archivos del juego. Añade sus propias ventanas, lee paquetes y habla con el servidor mediante paquetes propios <code>rg_…</code>.</p>
 <ul><li><b>Para jugadores:</b> estadísticas, registro de botín, bestiario, probador, barra de objetos, teclas de habilidades, rueda de la fortuna, tutorial.</li>
 <li><b>Para el servidor:</b> logros, tareas diarias, clasificación, encuestas, eventos con cuenta atrás, recompensas de conexión, gestor de mejoras, perfección SP, apuestas, panel de administración.</li>
 <li><b>Para presentaciones:</b> modo exhibición con datos de ejemplo, escenas listas y capturas con logo.</li></ul>""",
@@ -88,19 +88,19 @@ faq=[("El juego no arranca o se queda en la selección de servidor","Restaura el
 ("Discord no muestra el estado","Revisa app_id en RGMod.ini y que Discord esté abierto en el mismo ordenador.")],
 lic="""<p>El código tiene licencia MIT. Usa NosTaleSDK (ApourtArtt), NosSDK, WidgetKit y ControllerSupport (bazizyon) y nlohmann/json, todos con licencia MIT. Sus licencias están en la carpeta <code>third_party</code>.</p>
 <p>NosTale es una marca y propiedad de su editor. Este proyecto no está vinculado a él y no contiene archivos del juego.</p>""",
-foot="RG Client Studio · versión 0.9.0 · documentación",
+foot="NosTale Client Studio · versión 0.9.0 · documentación",
 )
 
 C["it"] = dict(
 name="Italiano",
-title="RG Client Studio",
+title="NosTale Client Studio",
 lead="Un'estensione per il client NosTale 0.9.3 dei server privati: nuove finestre, traguardi, eventi, camerino, sondaggi, pannello admin e 8 lingue. Si configura tutto in file di testo, senza programmare.",
 nav=["Inizio","Installazione","Tasti","Finestre","Vetrina e screenshot","Per i gestori del server","Perché così","Problemi","Licenze"],
 kbd_title="Tutte le scorciatoie",
 kbd_note="Lo stesso tasto apre e chiude una finestra. Ogni scorciatoia si cambia nel file della finestra, campo hotkey.",
 k_rows=["Tasti F","Maiusc + F","Tastierino numerico","Azioni"],
 actions=[("Alt+1 … 6","Abilità dalla finestra dei tasti"),("Ctrl+1 … 8","Oggetti dalla barra oggetti"),("Ctrl+K","Modalità cinema (rotazione telecamera)"),("Ctrl+P","Screenshot con il logo del server"),("Ctrl+F12","Pannello admin"),("Alt+F1 … F7","Scene per screenshot")],
-start="""<p>RG Client Studio è il file <code>EWSF.EWS</code> che il gioco carica all'avvio. Non modifica i file del gioco. Aggiunge finestre proprie, legge i pacchetti e parla con il server tramite pacchetti <code>rg_…</code>.</p>
+start="""<p>NosTale Client Studio è il file <code>EWSF.EWS</code> che il gioco carica all'avvio. Non modifica i file del gioco. Aggiunge finestre proprie, legge i pacchetti e parla con il server tramite pacchetti <code>rg_…</code>.</p>
 <ul><li><b>Per i giocatori:</b> statistiche, registro bottino, bestiario, camerino, barra oggetti, tasti abilità, ruota della fortuna, tutorial.</li>
 <li><b>Per il server:</b> traguardi, compiti giornalieri, classifica, sondaggi, eventi con conto alla rovescia, ricompense d'accesso, gestore potenziamenti, perfezione SP, scommesse, pannello admin.</li>
 <li><b>Per le presentazioni:</b> modalità vetrina con dati d'esempio, scene pronte e screenshot con logo.</li></ul>""",
@@ -133,5 +133,5 @@ faq=[("Il gioco non parte o si blocca alla scelta del server","Ripristina l'EWSF
 ("Discord non mostra lo stato","Controlla app_id in RGMod.ini e che Discord sia aperto sullo stesso computer.")],
 lic="""<p>Il codice è sotto licenza MIT. Usa NosTaleSDK (ApourtArtt), NosSDK, WidgetKit e ControllerSupport (bazizyon) e nlohmann/json, tutti sotto MIT. Le loro licenze sono nella cartella <code>third_party</code>.</p>
 <p>NosTale è un marchio e proprietà del suo editore. Questo progetto non è collegato a esso e non contiene file del gioco.</p>""",
-foot="RG Client Studio · versione 0.9.0 · documentazione",
+foot="NosTale Client Studio · versione 0.9.0 · documentazione",
 )

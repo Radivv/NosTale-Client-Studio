@@ -1,6 +1,8 @@
-<p align="center"><img src="docs/images/hero.png" alt="RG Client Studio: game-style windows for the NosTale client" width="100%"></p>
+<p align="center"><img src="docs/images/hero.png" alt="NosTale Client Studio: game-style windows for the NosTale client" width="100%"></p>
 
-<h1 align="center">RG Client Studio</h1>
+<h1 align="center">NosTale Client Studio</h1>
+
+<p align="center"><i>by RG.LAB</i></p>
 
 <p align="center">
 A client mod for <b>NosTale 0.9.3.3263</b> private servers: new game-style windows defined in JSON files,<br>
@@ -19,7 +21,7 @@ a drag-and-drop <b>Widget Studio</b> to design them, and 40 ready-made features 
 
 ## What it is
 
-RG Client Studio is a DLL that the NosTale client loads by itself at startup (as its splash-screen module `EWSF.EWS`), so it needs **no injector and no third-party loader**. Once in game it:
+NosTale Client Studio is a DLL that the NosTale client loads by itself at startup (as its splash-screen module `EWSF.EWS`), so it needs **no injector and no third-party loader**. Once in game it:
 
 * builds **windows from JSON files** (`RGWindows\*.json`) that look like native game windows, and **rebuilds them live** a second after you save the file;
 * fills those windows with **live data** from packets and game memory (`{gold}`, `{dps}`, `{boss_hp}`, `{top1_name}`… more than 300 placeholders);
@@ -79,7 +81,7 @@ Any hotkey can be changed in the window's file (`"hotkey"`).
 
 ## RG Widget Studio
 
-Open [`docs/studio/index.html`](docs/studio/index.html) in any browser (it works offline). If GitHub Pages is enabled for the `docs` folder, it is also online at `https://<user>.github.io/<repo>/studio/`.
+Open [`docs/studio/index.html`](docs/studio/index.html) in any browser (it works offline). If GitHub Pages is enabled for the `docs` folder, it is also online at `https://radivv.github.io/NosTale-Client-Studio/studio/`.
 
 * 9 element types: label, button, checkbox, slider, dropdown, text field, progress bar, rectangle, item slot; plain or tabbed windows.
 * All 40 windows of the mod as templates.
@@ -100,7 +102,7 @@ A minimal window:
   "widgets": [
     { "type": "label",  "x": 4, "y": 4,  "w": 230, "text": "Gold: {gold}   Level: {level}" },
     { "type": "button", "x": 4, "y": 30, "w": 120, "text": "Say hi",
-      "action": { "type": "info", "text": "Hello from RG Client Studio!" } }
+      "action": { "type": "info", "text": "Hello from NosTale Client Studio!" } }
   ]
 }
 ```

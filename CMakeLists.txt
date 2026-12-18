@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(RGClientStudio CXX)
+project(NosTaleClientStudio CXX)
 
 # Output: EWSF.EWS (32-bit DLL that the NosTale client loads as its splash screen).
 if(NOT CMAKE_SIZEOF_VOID_P EQUAL 4)
