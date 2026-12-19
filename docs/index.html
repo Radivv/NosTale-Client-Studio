@@ -51,7 +51,7 @@ const TX = {"en": {"h1": "try it live", "lead": "The Widget Studio runs right he
 const NAMES = {en:"English", pl:"Polski", de:"Deutsch", fr:"Français"};
 const q = new URLSearchParams(location.search).get("lang");
 const n2 = (navigator.language || "en").toLowerCase().slice(0, 2);
-const L = TX[q] ? q : (TX[n2] ? n2 : "en"), X = TX[L];
+const L = TX[q] ? q : "en", X = TX[L];      // English unless a language is picked
 document.documentElement.lang = L;
 for (const id of ["h1","lead","open","guide","dl","try","wins","foot"]) document.getElementById(id).textContent = X[id];
 document.getElementById("shot").alt = X.alt;
